@@ -1,0 +1,1550 @@
+﻿TY  - JOUR
+AU  - Babar, MI
+AU  - Ghazali, M
+AU  - Jawawi, DNA
+AU  - Shamsuddin, SM
+AU  - Ibrahim, N
+TI  - PHandler: An expert system for a scalable software requirements prioritization process
+T2  - KNOWLEDGE-BASED SYSTEMS
+AB  - Software requirements engineering is a critical discipline in the software development life cycle. The major problem in software development is the selection and prioritization of the requirements in order to develop a system of high quality. This research analyzes the issues associated with existing software requirement prioritization techniques. One of the major issues in software requirement prioritization is that the existing techniques handle only toy projects or software projects with very few requirements. The current techniques are not suitable for the prioritization of a large number of requirements in projects where requirements may grow to the hundreds or even thousands. The research paper proposes an expert system, called the Priority Handler (PHandler), for requirement prioritization. PHandler is based on the value-based intelligent requirement prioritization technique, neural network and analytical hierarchical process in order to make the requirement prioritization process scalable. The back-propagation neural network is used to predict the value of a requirement in order to reduce the extent of expert biases and make the PHandler efficient. Moreover, the analytical hierarchy process is applied on prioritized groups of requirements in order to enhance the scalability of the requirement prioritization process. (C) 2015 Elsevier B.V. All rights reserved.
+SN  - 0950-7051
+SN  - 1872-7409
+DA  - AUG
+PY  - 2015
+VL  - 84
+SP  - 179
+EP  - 202
+DO  - 10.1016/j.knosys.2015.04.010
+AN  - WOS:000356119700016
+ER  -
+
+TY  - JOUR
+AU  - Motger, Q
+AU  - Miaschi, A
+AU  - Dell'Orletta, F
+AU  - Franch, X
+AU  - Marco, J
+TI  - Leveraging encoder-only large language models for mobile app review feature extraction
+T2  - EMPIRICAL SOFTWARE ENGINEERING
+AB  - Mobile app review analysis presents unique challenges due to the low quality, subjective bias, and noisy content of user-generated documents. Extracting features from these reviews is essential for tasks such as feature prioritization and sentiment analysis, but it remains a challenging task. Meanwhile, encoder-only models based on the Transformer architecture have shown promising results for classification and information extraction tasks for multiple software engineering processes. This study explores the hypothesis that encoder-only large language models can enhance feature extraction from mobile app reviews. By leveraging crowdsourced annotations from an industrial context, we redefine feature extraction as a supervised token classification task. Our approach includes extending the pre-training of these models with a large corpus of user reviews to improve contextual understanding and employing instance selection techniques to optimize model fine-tuning. Empirical evaluations demonstrate that these methods improve the precision and recall of extracted features and enhance performance efficiency. Key contributions include a novel approach to feature extraction, annotated datasets, extended pre-trained models, and an instance selection mechanism for cost-effective fine-tuning. This research provides practical methods and empirical evidence in applying large language models to natural language processing tasks within mobile app reviews, offering improved performance in feature extraction.
+SN  - 1382-3256
+SN  - 1573-7616
+DA  - APR 21
+PY  - 2025
+VL  - 30
+IS  - 3
+C7  - 104
+DO  - 10.1007/s10664-025-10660-y
+AN  - WOS:001471816400001
+ER  -
+
+TY  - CPAPER
+AU  - Karumuri, MS
+AU  - Rudra, A
+AU  - Agrawal, M
+A1  - IEEE
+TI  - Benchmarking AI vs Human Decision-Making in Product Management: A Controlled Study on Prioritization and Roadmap Quality
+T2  - SOUTHEASTCON 2026
+CP  - 2026 SoutheastCon
+AB  - Product management demands continuous prioritization, triage, and roadmap planning. While large language models (LLMs) show increasing capability in software engineering, rigorous empirical comparison against human decision-makers in product management remains absent. This paper presents a controlled study benchmarking AI against humans across three tasks: requirement prioritization (T1), issue triage (T2), and roadmap grouping (T3). Using 2,847 labeled issues from 12 open-source projects, we evaluate three GPT-4 configurations (LLM-only, RAG-augmented, structured protocol) against individual and consensus human baselines. RAG-augmented AI achieves NDCG@10 of 0.847 (95% CI: [0.831, 0.863]), statistically comparable to human consensus (0.856) via Wilcoxon signed-rank tests, while significantly outperforming individuals (0.792, p < 0.001). Humans retain superior performance on novel edge cases and constraint satisfaction. We provide cross-model generalization analysis, qualitative failure cases, and complete reproducibility artifacts.
+SN  - 1091-0050
+SN  - 979-8-3315-4642-7
+SN  - 979-8-3315-4643-4
+PY  - 2026
+SP  - 899
+EP  - 903
+DO  - 10.1109/SoutheastCon63549.2026.11476649
+AN  - WOS:001832498200399
+ER  -
+
+TY  - CPAPER
+AU  - Muhammad, AP
+AU  - Svensson, RB
+AU  - Inayat, I
+ED  - Scanniello, G
+ED  - Lenarduzzi, V
+ED  - Romano, S
+ED  - Vegas, S
+ED  - Francese, R
+TI  - Influence of LLM Prioritizations on Human Decisions in Requirements Engineering
+T2  - PRODUCT-FOCUSED SOFTWARE PROCESS IMPROVEMENT, PROFES 2025
+CP  - 26th International Conference on Product Focused Software Process Improvement-PROFES-Annual
+AB  - Prioritizing software requirements is a critical yet subjective task in early-stage development. As large language models (LLMs) such as ChatGPT become increasingly integrated into software engineering workflows, it remains unclear how their suggestions influence human decision-making in tasks that require judgment and trade-offs. In particular, little is known about how the reasoning style of LLM-generated justifications, whether intuitive or analyticalaffects user trust, confidence, and behavioral responses. This study explores how LLMs shape human prioritization decisions through a controlled survey. Participants ranked requirements for two hypothetical projects, then reviewed LLM-generated prioritizations framed using either intuitive (System 1) or analytical (System 2) reasoning. After exposure, they could revise their rankings and changes in confidence, cognitive effort, and trust in the LLM. Findings show that participants treated the LLM as a cognitive aid rather than an authority: most retained their original decisions, but confidence increased and perceived effort declined. Evaluations of the LLMs accuracy and trustworthiness were generally moderate, with reasoning style having a limited effect. These results suggest that LLMs can support human reasoning in requirements engineering, not by replacing human judgment but by reinforcing it through structured external input.
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-032-12089-2
+SN  - 978-3-032-12088-5
+PY  - 2026
+VL  - 16361
+SP  - 369
+EP  - 384
+DO  - 10.1007/978-3-032-12089-2_23
+AN  - WOS:001718768800023
+ER  -
+
+TY  - CPAPER
+AU  - Cornide-Reyes, H
+AU  - Angulo, V
+AU  - Monsalves, D
+A1  - IEEE
+TI  - Generative Artificial Intelligence for AgileRE: A Systematic Mapping
+T2  - 2025 44TH INTERNATIONAL CONFERENCE OF THE CHILEAN COMPUTER SCIENCE SOCIETY, SCCC
+CP  - 44th International Conference of the Chilean Computer Science Society-SCCC
+AB  - This article presents a systematic mapping study on the use of Generative Artificial Intelligence (GenAI) in Agile Requirements Engineering (AgileRE) processes. Given the increasing integration of large language models (LLMs) such as GPT-3, GPT-4, and Codex into software development, this study explores their specific application in agile contexts. Based on the analysis of 32 primary studies published between 2020 and 2024 in indexed databases (Scopus, WoS, ACM, IEEE), we address four research questions regarding GenAI applications, challenges, tools, and impact in AgileRE. The results reveal the growing use of GenAI for requirements interpretation and generation, backlog prioritization, documentation, and automated validation. Reported benefits include productivity gains, improved code quality, and workflow automation. Challenges relate to explainability, data availability, organizational readiness, and ethical concerns. This study provides a comprehensive overview of current knowledge and outlines future research directions to support the ethical and practical integration of GenAI into agile software development environments.
+SN  - 1522-4902
+SN  - 979-8-3315-9716-0
+SN  - 979-8-3315-9717-7
+PY  - 2025
+DO  - 10.1109/SCCC67219.2025.11420613
+AN  - WOS:001820773200064
+ER  -
+
+TY  - JOUR
+AU  - Hernández-Agüero, E
+AU  - Quesada-López, C
+AU  - Chaves-Sánchez, JP
+TI  - Assessing and refining user stories using large language models: a replication study in a real-world organizational software-development setting
+T2  - SCIENCE OF COMPUTER PROGRAMMING
+AB  - Specifying and maintaining high-quality user stories is challenging because project contexts evolve, natural-language artifacts are ambiguous, and manual assessment requires substantial effort. The INVEST criteria provide a structured framework for evaluating whether user stories are Independent, Negotiable, Valuable, Estimable, Small, and Testable. This study examines run-to-run variability and model-expert alignment through a two-phase design. The first phase comprised a dependent replication in which 60 original Spanish-language user stories were evaluated by three experts, GPT-5.1 Thinking (ChatGPT interface), and GPT-5.1 (API-based). The second phase extended the design through structured refinement of the original stories followed by reevaluation of the refined versions under the same Likert (1-5) scale and INVEST rubric. Results were criterion-and execution-condition-specific. Evaluator-related differences in the initial evaluation were detected in a limited subset of comparisons. Across all criterion-condition combinations, paired analyses generally indicated smaller absolute expert-model discrepancies after refinement and reevaluation, although magnitudes were heterogeneous and zero changes were frequent. In the initial evaluation, model ratings more often fell below the expert median when ratings differed; this pattern persisted less uniformly after refinement. Agreement for the average of the three expert ratings was high under ICC(2,3), while ordinal agreement varied by criterion in one refined condition. Overall, the findings are consistent with a potential complementary role for large language models in INVEST-based evaluation and structured refinement, but they do not establish causal improvement, model superiority, or equivalence with expert judgment. However, human oversight remains essential for contextual validation, interpretation, and backlog prioritization.
+SN  - 0167-6423
+SN  - 1872-7964
+DA  - MAR
+PY  - 2027
+VL  - 257
+C7  - 103575
+DO  - 10.1016/j.scico.2026.103575
+C6  - OCT 2026
+AN  - WOS:001910259300001
+ER  -
+
+TY  - CPAPER
+AU  - Sami, MA
+AU  - Waseem, M
+AU  - Zhang, ZY
+AU  - Rasheed, Z
+AU  - Systä, K
+AU  - Abrahamsson, P
+ED  - Pfahl, D
+ED  - Huerta, JG
+ED  - Klunder, J
+ED  - Anwar, H
+TI  - Early Results of an AI Multiagent System for Requirements Elicitation and Analysis
+T2  - PRODUCT-FOCUSED SOFTWARE PROCESS IMPROVEMENT, PROFES 2024
+CP  - 25th International Conference on Product Focused Software Process Improvement
+AB  - In agile software development, user stories capture requirements from the user's perspective, emphasizing their needs and each feature's value. Writing concise and quality user stories is necessary for guiding software development. Alongside user story generation, prioritizing these requirements ensures that the most important features are developed first, maximizing project value. This study explores the use of Large Language Models (LLMs) to automate the process of user story generation, quality assessment, and prioritization. We implemented a multi-agent system using Generative Pre-trained Transformers (GPT), specifically GPT-3.5 and GPT-4o, to generate and prioritize user stories from the initial project description. Our experiments on a real-world project demonstrate that GPT-3.5 handled user story generation well, achieving a higher semantic similarity score comnpared to the GPT4o. Both models showed consistent performance in prioritizing requirements, effectively identifying the core features of the application. These early results indicate that LLMs have significant potential for automating requirements analysis, particularly generating and prioritizing user stories.
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-78386-9
+SN  - 978-3-031-78385-2
+PY  - 2025
+VL  - 15452
+SP  - 307
+EP  - 316
+DO  - 10.1007/978-3-031-78386-9_20
+AN  - WOS:001423664600020
+ER  -
+
+TY  - JOUR
+AU  - Mihany, FA
+AU  - Galal-Edeen, GH
+AU  - Hassanein, EE
+AU  - Moussa, H
+TI  - Data-Driven Requirements Elicitation from App Reviews Framework Based on BERT
+T2  - APPLIED SCIENCES-BASEL
+AB  - Market-Driven Requirements Engineering (MDRE) integrates traditional Requirements Engineering (RE) practices, such as Requirements Elicitation and requirements prioritization, with market analysis. Offering software products to an open market has become a trend, yet it has many challenges. In MDRE, there are diverse sources for requirements including support teams, subcontractors, sales, and marketing teams. So, the MDRE process must provide ongoing requirements gathering techniques to ensure no crucial requirements are overlooked. It is generally possible for users to search and download software applications through app stores (such as the Google Play Store and Apple App Store) for various purposes. Users are allowed to express their opinions about the software applications by writing text messages which are widely known as "app reviews". Utilizing these app reviews as a source of requirements while planning to develop a similar software application may have promising results. Therefore, the concept of "App Reviews Utilization" has emerged and can be applied for various purposes. This research utilizes app reviews in Requirements Elicitation while developing a software product in the market-driven development context. Furthermore, these reviews may be noisy and informally expressed. This paper proposes a framework, Automatic Requirements Elicitation from App Reviews (AREAR), that integrates Natural Language Processing (NLP) techniques with pre-trained Language Models to automatically elicit requirements from available app reviews while developing a market-driven software product. AREAR employed the Bidirectional Encoder Representation from the Transformers (BERT) Language Model. The proposed framework achieved an improved Accuracy and F1 score as compared to previous research.
+SN  - 2076-3417
+DA  - SEP 4
+PY  - 2025
+VL  - 15
+IS  - 17
+C7  - 9709
+DO  - 10.3390/app15179709
+AN  - WOS:001569562000001
+ER  -
+
+TY  - JOUR
+AU  - Mihany, FA
+AU  - Galal-Edeen, GH
+AU  - Hassanein, EE
+AU  - Moussa, H
+TI  - Data-Driven Requirements Prioritization Framework for App Reviews
+T2  - INVENTIONS
+AB  - The rapid expansion of market-driven software product development has led to the increasing use of User-Generated Content (UGC), such as mobile application user reviews, as a valuable source of requirements. However, unlike the traditional requirements engineering (RE) process, data-driven RE introduces several challenges, particularly in requirements elicitation and prioritization. Traditional requirements prioritization techniques typically rely on stakeholders' involvement; however, in data-driven and market-driven development contexts, explicit stakeholders are often absent. Thus, we propose a DAta-driven Requirements Prioritization (DARP) framework that integrates Natural Language Processing (NLP), topic modeling, and Large Language Models (LLMs) to automate requirements prioritization in a data-driven development context. The proposed framework utilizes BERTopic to identify latent topics in user reviews and incorporates Hierarchical Density-Based Spatial Clustering of Applications with Noise (HDBSCAN) to group semantically related requirements. The proposed framework introduces a robust and automated prioritization applied to mobile app reviews. The scope of the proposed framework is user-perspective prioritization. Our objective is to detect insights from app reviews to reflect the voice of the customer. The results indicate that leveraging NLP and topic modeling techniques provides an effective data-driven approach to requirements prioritization.
+SN  - 2411-5134
+DA  - MAR 31
+PY  - 2026
+VL  - 11
+IS  - 2
+C7  - 33
+DO  - 10.3390/inventions11020033
+AN  - WOS:001749753600001
+ER  -
+
+TY  - JOUR
+AU  - Sadiq, M
+AU  - Devi, VS
+TI  - Prioritization and Selection of the Software Requirements using Rough-Set Theory
+T2  - IETE JOURNAL OF RESEARCH
+AB  - Software requirements prioritization and selection is an important activity of the requirements elicitation process. The objective of this process is to prioritize the software requirements so that high-ranked requirements can be selected for implementation. The information stored in the fuzzy-based methods contains vague or uncertain statements of stakeholder's perceptions. This is modeled by the different types of membership functions. In these methods, selection of the membership function depends on the subjective judgements and thus it lacks objectivity. As a result, it may change the ranking values of the software requirements. To address this issue, this paper presents a method for the prioritization and selection of the software requirements using rough-set theory. The proposed method is compared with three fuzzy-based methods which are used to calculate the ranking values of software requirements. Both small and large set of requirements of an examination system have been used in comparative study based on the following criteria: (a) agreement measure, (b) number of judgements by decision makers, and (c) modeling of uncertainty.
+SN  - 0377-2063
+SN  - 0974-780X
+DA  - SEP 20
+PY  - 2023
+VL  - 69
+IS  - 8
+SP  - 5169
+EP  - 5186
+DO  - 10.1080/03772063.2021.1973593
+C6  - SEP 2021
+AN  - WOS:000698702900001
+ER  -
+
+TY  - CPAPER
+AU  - Sharif, N
+AU  - Zafar, K
+AU  - Zyad, W
+A1  - IEEE
+TI  - Optimization of Requirement Prioritization using Computational Intelligence Technique
+T2  - 2014 INTERNATIONAL CONFERENCE ON ROBOTICS AND EMERGING ALLIED TECHNOLOGIES IN ENGINEERING (ICREATE)
+CP  - International Conference on Robotics and Emerging Allied Technologies in Engineering (iCREATE)
+AB  - Requirement Engineering (RE) is considered as an important part in Software Development Life Cycle. It is a traditional Software Engineering (SE) process. The goal of RE is to Identify, Analyze, Document and Validate requirements. Requirement Prioritization is a crucial step towards making good decisions about product plan but it is often neglected. It is observed that in many cases the product is considered as a failure without proper prioritization because it fails to meet its core objectives. When a project has tight schedule, restricted resources, and customer expectations are high then it is necessary to deploy the most critical and important features as early as possible. For this purpose requirements are prioritized. Several requirement prioritization techniques have been presented by various researchers over the past years in the domain of SE as well as Computational Intelligence. A new technique is presented in this paper which is a hybrid of both domains named as FuzzyHCV. FuzzyHCV is a hybrid of Hierarchical Cumulative Voting (HCV) and Fuzzy Expert System. Comparative analysis is performed between new technique and an existing HCV technique. Result shows that proposed technique has proved to be more reliable and accurate.
+SN  - 978-1-4799-5132-1
+PY  - 2014
+SP  - 228
+EP  - 234
+AN  - WOS:000356502300043
+ER  -
+
+TY  - CHAP
+AU  - Selamat, PAA
+ED  - Azar, AT
+ED  - Vaidyanathan, S
+TI  - A Hybridized Approach for Prioritizing Software Requirements Based on K-Means and Evolutionary Algorithms
+T2  - COMPUTATIONAL INTELLIGENCE APPLICATIONS IN MODELING AND CONTROL
+AB  - One of the major challenges facing requirements prioritization techniques is accuracy. The issue here is lack of robust algorithms capable of avoiding a mismatch between ranked requirements and stakeholder's linguistic ratings. This problem has led many software developers in building systems that eventually fall short of user's requirements. In this chapter, we propose a new approach for prioritizing software requirements that reflect high correlations between the prioritized requirements and stakeholders' linguistic valuations. Specifically, we develop a hybridized algorithm which uses preference weights of requirements obtained from the stakeholder's linguistic ratings. Our approach was validated with a dataset known as RALIC which comprises of requirements with relative weights of stakeholders.
+SN  - 1860-949X
+SN  - 1860-9503
+SN  - 978-3-319-11017-2
+SN  - 978-3-319-11016-5
+PY  - 2015
+VL  - 575
+SP  - 73
+EP  - 93
+DO  - 10.1007/978-3-319-11017-2_4
+DO  - 10.1007/978-3-319-11017-2
+AN  - WOS:000357283700005
+ER  -
+
+TY  - JOUR
+AU  - Tonella, P
+AU  - Susi, A
+AU  - Palma, F
+TI  - Interactive requirements prioritization using a genetic algorithm
+T2  - INFORMATION AND SOFTWARE TECHNOLOGY
+CP  - 2nd International Symposium on Search Based Software Engineering
+AB  - Context: The order in which requirements are implemented affects the delivery of value to the end-user, but it also depends on technical constraints and resource availability. The outcome of requirements prioritization is a total ordering of requirements that best accommodates the various kinds of constraints and priorities. During requirements prioritization, some decisions on the relative importance of requirements or the feasibility of a given implementation order must necessarily resort to a human (e.g., the requirements analyst), possessing the involved knowledge.
+   Objective: In this paper, we propose an Interactive Genetic Algorithm (IGA) that includes incremental knowledge acquisition and combines it with the existing constraints, such as dependencies and priorities. We also assess the performance of the proposed algorithm.
+   Method: The validation of IGA was conducted on a real case study, by comparing the proposed algorithm with the state of the art, interactive prioritization technique Incomplete Analytic Hierarchy Process (IAHP).
+   Results: The proposed method outperforms IAHP in terms of effectiveness, efficiency and robustness to decision maker errors.
+   Conclusion: IGA produces a good approximation of the reference requirements ranking, requiring an acceptable manual effort and tolerating a reasonable human error rate. (C) 2012 Elsevier B.V. All rights reserved.
+SN  - 0950-5849
+DA  - JAN
+PY  - 2013
+VL  - 55
+IS  - 1
+SP  - 173
+EP  - 187
+DO  - 10.1016/j.infsof.2012.07.003
+AN  - WOS:000311013200010
+ER  -
+
+TY  - JOUR
+AU  - Almoqren, N
+AU  - Alrashoud, M
+TI  - A Context-Aware Semantic Genetic Algorithm for Requirements Prioritization
+T2  - MATHEMATICS
+AB  - In contemporary software development, user satisfaction plays a central role in guiding software evolution, particularly in domains driven by continuous user feedback. Such feedback contains valuable signals about functional priorities, quality concerns, and emerging risks; however, its unstructured nature makes requirements prioritization for releasing planning complex and error-prone. This challenge is further amplified by differences in perceived value, risk severity, and semantic interdependencies among requirements. This paper proposes a Context-Aware Semantic Genetic Algorithm (CA-SGA) that formulates requirements prioritization and release planning as a unified optimization problem that jointly considers user satisfaction and dependency-based cohesion. The approach is built upon a predefined Context-Aware Semantic Requirement Matrix (CASRM), which encodes Kano-based functional importance, risk impact levels inferred from user feedback, and semantic dependencies derived from an ontology-driven Dependency structure matrix. These components are integrated into a composite fitness function that maximizes satisfaction while accounting for contextual dependencies and feasibility constraints. The proposed method is evaluated on a large-scale real-world mobile banking dataset and compared against multiple baseline approaches. The results demonstrate that CA-SGA consistently generates more coherent and effective release plans, achieving higher fitness values and improved convergence stability.
+SN  - 2227-7390
+DA  - MAY 27
+PY  - 2026
+VL  - 14
+IS  - 11
+C7  - 1868
+DO  - 10.3390/math14111868
+C6  - MAY 2026
+AN  - WOS:001790133800001
+ER  -
+
+TY  - JOUR
+AU  - Alfassam, NI
+AU  - Abdullah-Al-Wadud, M
+AU  - Alrashoud, MR
+TI  - Black Hole Algorithm for Software Requirements Prioritization
+T2  - IEEE ACCESS
+AB  - With the increase in complexity in the software development process, the optimization of requirements management has developed into a critical and necessary task in Software Engineering. The selection and prioritization of software requirements is one of the most commonly encountered issues among the many requirements for software release. Software engineers have introduced several methods for solving these problems. The Black Hole Algorithm (BHA) is a population-based approach. It is among one of the many modern approaches and has been successfully applied to solve optimization problems. The purpose of this study is to provide a BHA-based solution to the Requirements Prioritization (RP) problem. Furthermore, the proposed BHA-based solution was evaluated on three real-world datasets (RALIC, Word, and ReleasePlanner), and its performance was compared with that of multiple state-of-the-art algorithms, including Ant Colony Optimization (ACO), Genetic Algorithm (GA), Grey Wolf Optimizer (GWO), Particle Swarm Optimization (PSO), Fitness Dependent Optimizer (FDO), Goose Algorithm (GAO), and Lagrange Elementary Optimization (LEO). The findings show that BHA consistently yielded higher fitness values, reaching 98.37% for Word, 98.82% for ReleasePlanner, and 99.67% for RALIC. In contrast, the highest percentages achieved by PSO were 95.01%, 90.53%, and 94.37%, respectively, while ACO, GA, GWO, FDO, GAO, and LEO also remained behind BHA in all three datasets. Thus, BHA outperforms competing techniques and provides a better solution to the problem of software requirements prioritization.
+SN  - 2169-3536
+PY  - 2025
+VL  - 13
+SP  - 95810
+EP  - 95820
+DO  - 10.1109/ACCESS.2025.3574998
+AN  - WOS:001504135500027
+ER  -
+
+TY  - JOUR
+AU  - Anwar, R
+AU  - Bashir, MB
+TI  - KPSO-Fuzzy: An AI-based Hybrid Approach for Software Requirements Prioritization
+T2  - E-INFORMATICA SOFTWARE ENGINEERING JOURNAL
+AB  - Context: Software requirements outline customer expectations for their software and are critical for successful project outcomes. As software becomes increasingly complex due to its size and diverse features, it is vital to prioritize these requirements to utilize development resources effectively. To address this challenge, researchers are exploring new strategies and improved solutions using artificial intelligence (AI) tools. In our systematic literature review conducted in 2023, we found that existing requirements prioritization techniques predominantly rely on human input and have several limitations. These include inaccuracies, overlapping results, scalability issues, and excessive time consumption. These challenges can be mitigated by incorporating key features from AI-based software requirements prioritization techniques.<br /> Objective: The primary goal of this study is to develop a Hybrid AI-based requirements prioritization technique named as "KPSO-Fuzzy that effectively balances user preferences and technical dependencies.<br /> Method: We propose a Hybrid prioritization method called Hybrid KPSO-Fuzzy. First, we use K-Means clustering to group technically dependent functional requirements into three distinct clusters. In the next phase, we apply the Particle Swarm Optimization (PSO) algorithm along with Fuzzy Logic to prioritize each cluster simultaneously. Clusters that achieve higher accuracy will be selected to create the most effective prioritized lists of requirements. We conducted extensive experiments to validate our proposed approach, focusing on accuracy, scalability, and computation time.<br /> Results: The comparative analysis shows that our proposed Hybrid KPSO-Fuzzy method outperforms PSO, Fuzzy Logic, Multi-objective Artificial Bee Colony optimization and Hybrid Genetic Algorithms in terms of accuracy, scalability, and efficiency.<br /> Conclusions: Overall, this study clarifies the application domains for various AI-based techniques, enabling users to maximize their benefits.
+SN  - 1897-7979
+SN  - 2084-4840
+PY  - 2026
+VL  - 20
+IS  - 1
+C7  - 260108
+DO  - 10.37190/e-Inf260108
+AN  - WOS:001780300500001
+ER  -
+
+TY  - CPAPER
+AU  - Sureka, A
+A1  - IEEE
+TI  - Requirements Prioritization and Next-Release Problem under Non-Additive Value Conditions
+T2  - 2014 23RD AUSTRALASIAN SOFTWARE ENGINEERING CONFERENCE (ASWEC)
+CP  - 23rd Australasian Software Engineering Conference (ASWEC)
+AB  - Next Release Problem (NRP) is a complex combinatorial optimization problem consisting of identifying a subset of software requirements maximizing the business value under given constraints such as cost and resource limitation, time and functionality related dependencies between requirements. NRP can be mathematically formulated as an integer linear programming problem and previous researches solve the NRP multi-objective optimization problem using exact and metaheuristic search techniques. We present a mathematical formulation of the NRP under conditions of non-additive customer valuations (positive and negative synergies) across requirements. We present a model that allows customers to state their preferences or valuations across bundles or combinations of requirements. We analyze the economic efficiency gains, cognitive and computationally complexity of the proposed model. We conduct experiments to investigate the applicability of multi-objective evolutionary algorithms (MOEAs) in solving the NRP with non-additive valuations and implication constraints on requirements. We compare and contrast the performance of state-of-the-art MOEAs such as NSGA-II and GDE3 on synthetic dataset representing multiple problem characteristics and size and present the result of our empirical analysis.
+SN  - 1530-0803
+SN  - 978-1-4799-3149-1
+PY  - 2013
+SP  - 120
+EP  - 123
+DO  - 10.1109/ASWEC.2014.12
+AN  - WOS:000355986400017
+ER  -
+
+TY  - JOUR
+AU  - Gupta, A
+AU  - Gupta, C
+TI  - A Collaborative Effort-Benefit-Value Analysis Model to Support Requirements Reuse for Software Requirements Prioritization
+T2  - INTERNATIONAL JOURNAL OF SOFTWARE INNOVATION
+AB  - This paper proposes a collaborative method to prioritize the set of requirements backing the concept of requirement re usability through crowd sourcing platform. Both stakeholder and developer perspectives are captured and effort-benefit-value analysis model is presented. Stakeholder priority is captured using Fuzzy TOPSIS model, and developer priority is captured by analyzing inter-relationships among requirements in the form of dependency. Further, a provision is provided to resolve conflicts between requirement pairs in an interactive manner to produce final ranking accepted to both with minimum conflict. An experimental proof of concept is provided by comparing results of proposed approach with state of art, fuzzy analytic hierarchy process (FAHP), interactive genetic algorithm (IGA) techniques, and on a dataset. Results of experimentation conclude that presented approach is capable of producing accurate and comparable results in addition to handling issue of dependency, multi- criteria preferences, reliability, and robustness to errors.
+SN  - 2166-7160
+SN  - 2166-7179
+DA  - JAN-MAR
+PY  - 2021
+VL  - 9
+IS  - 1
+SP  - 37
+EP  - 51
+DO  - 10.4018/IJSI.2021010104
+AN  - WOS:000587502700004
+ER  -
+
+TY  - JOUR
+AU  - Alrashoud, M
+AU  - Abhari, A
+TI  - Perception-Based Software Release Planning
+T2  - INTELLIGENT AUTOMATION AND SOFT COMPUTING
+AB  - Release planning is a cornerstone of incremental software development. This paper proposes a novel framework that performs the prioritization aspect of the software release-planning process. The aim of this framework is to help software product managers to select the most promising requirements that will be implemented in the next release. Many variables affect release planning, including: The importance of requirements as perceived by the different stakeholders; decision weights of the stakeholders; the risk associated with each requirement as estimated by the development team; the effort needed to implement each requirement; the release size (the effort allocated to implement and deliver a software release); and the dependencies among requirements. We assume that there are no ambiguities in defining the dependencies among requirements. Also it is assumed that the estimation of the available effort is accurate. Because of human perception, such variables as importance, risk, and required effort have a high degree of imprecision and uncertainty. Therefore, the strength and practicality of the Fuzzy Inference System (FIS) is employed to manipulate uncertainty in these three factors. In order to reflect the disagreements among the stakeholders on the FIS engine, the polling method is used to define the parameters of the membership functions of the importance variable. The effectiveness of the proposed framework is compared to genetic algorithm approach, which is applied in many works in the literature. The results of this comparison show that the proposed FIS-based approach achieves higher degree of stakeholders' satisfaction than genetic algorithm-based approach.
+SN  - 1079-8587
+SN  - 2326-005X
+DA  - APR 3
+PY  - 2015
+VL  - 21
+IS  - 2
+SP  - 175
+EP  - 195
+DO  - 10.1080/10798587.2014.960229
+AN  - WOS:000351908100004
+ER  -
+
+TY  - JOUR
+AU  - Aldaeej, AA
+TI  - Anticipating user desires: predicting software product feature demand through consumer behavioral analytics
+T2  - FRONTIERS IN BIG DATA
+AB  - In this study, we introduce the Dynamic Behavioral Feature Predictor (DBFP), a machine learning model designed to predict feature demands for software products based on consumer behavioral analytics. The model leverages advanced techniques such as Deep Convolutional Neural Networks (1D CNN) and Long Short-Term Memory (LSTM) networks to identify complex user behavior patterns. We demonstrate that DBFP achieves a high accuracy of 99%, outperforming established models such as LSTM and 1D CNN in extensive comparative experiments. Although the model shows promising performance, we note that its accuracy may be sensitive to data quality, and further research is needed to evaluate its robustness in real-world applications. DBFP excels at identifying diverse user behavior types, offering tailored recommendations for software features that align with individual user preferences. This paper highlights the potential of behavioral analytics in personalizing software development, enhancing the user experience, and improving the efficiency of feature prioritization. By bridging the fields of machine learning, big data (BD), and software personalization, DBFP lays the foundation for future advancements in user-centric software engineering. This study not only contributes to the field of predictive analytics but also opens new avenues for applying behavioral insights to software design and development.
+SN  - 2624-909X
+DA  - SEP 24
+PY  - 2026
+VL  - 9
+C7  - 1931695
+DO  - 10.3389/fdata.2026.1931695
+AN  - WOS:001896136400001
+ER  -
+
+TY  - JOUR
+AU  - Ramezani, A
+AU  - Motameni, H
+AU  - Tabari, MY
+AU  - Barzegar, B
+TI  - A Novel Approach for Prioritizing Non-Functional Requirements Considering Stakeholders' Organizational Influence
+T2  - IET SOFTWARE
+AB  - Requirement prioritization (RP) is considered one of the main activities of requirement engineering (RE). The stakeholders' feedback and viewpoints in a project form the basis of RP. Two types of stakeholders can be included in a software project, one of which is the system architect and the other is the system users. After evaluating the organization and determining the non-functional requirements (NFRs), the system architects identify the technical relationships among these NFRs, while system users contribute usage-driven viewpoints that reflect their operational experiences. Stakeholders possess varying levels of organizational power, which is determined by consolidating a defined set of parameters-namely influence, project involvement, and contribution-through an expert-driven assessment. While this study focuses on these core parameters, the framework allows the incorporation of additional organizational indicators in future applications if required. This composite metric was then quantified using the $100 method to assign a final power value to each stakeholder group. An NFR's prioritization depends on both types of stakeholders. This study aimed to prioritize NFRs by collecting and extracting data from these two categories of stakeholders, leading to a heuristic smooth average approach (SAA). This approach increased the prioritization speed compared to the genetic algorithm (GA) and analytic hierarchy process (AHP) by 19% and 41%, respectively. The ease of use in prioritization also improved by 22.5% and 65%, respectively, compared to the other two approaches.
+SN  - 1751-8806
+SN  - 1751-8814
+PY  - 2026
+VL  - 2026
+IS  - 1
+C7  - 1906213
+DO  - 10.1049/sfw2/1906213
+AN  - WOS:001690597700001
+ER  -
+
+TY  - CPAPER
+AU  - Lunarejo, MIL
+ED  - Moreira, A
+ED  - Schneider, K
+ED  - Vierhauser, M
+ED  - ClelandHuang, J
+TI  - Requirements prioritization based on multiple criteria using Artificial Intelligence techniques
+T2  - 29TH IEEE INTERNATIONAL REQUIREMENTS ENGINEERING CONFERENCE (RE 2021)
+CP  - 29th IEEE International Requirements Engineering Conference (RE)
+AB  - Traditional methods for requirements prioritization (RP) are currently limited by scalability and lack of automation issues. In recent years, there has been an exponential growth in the use of Artificial Intelligence (AI) techniques in different areas of software engineering (e.g., requirements analysis, testing, maintenance). In particular, I have found thirteen RP methods applying AI techniques such as machine learning, or genetic algorithms. 38% of these approaches seek to improve the scalability problem, whereas only 15% of them aim to improve the automation aspect along the RP process. Moreover, all these studies have carried out their evaluations with a number of requirements no greater than 100.
+   In order to address the issues of scalability and lack of automation in RP, the present research project aims to propose a semiautomatic multiple-criteria prioritization method for functional and non-functional requirements of software projects developed within the Software Product-Lines paradigm. The proposed RP method will be based on the combination of Natural Language Processing techniques and Machine Learning algorithms, and for its validation, empirical studies will be carried out with real web-based geographic information systems (GIS). This paper describes the problem and technical challenges to be addressed, the related works, as well as the main contributions of the proposed solution.
+SN  - 2332-6441
+SN  - 978-1-6654-2856-9
+PY  - 2021
+SP  - 480
+EP  - 485
+DO  - 10.1109/RE51729.2021.00072
+AN  - WOS:000788292800065
+ER  -
+
+TY  - JOUR
+AU  - Rojas, L
+AU  - Olivares-Rodríguez, C
+AU  - Alvarez, C
+AU  - Campos, PG
+TI  - OurRank: A Software Requirements Prioritization Method Based on Qualitative Assessment and Cost-Benefit Prediction
+T2  - IEEE ACCESS
+AB  - Requirements prioritization is an activity aimed at determining the essential requirements to include in a software release. Although there are several prioritization methods to systematize this task, there are still unresolved challenges. Existing methods do not guarantee that requirements prioritization meets stakeholder expectations and goals. This is because most prioritization methods operate by considering only quantitative information, making it difficult to formally capture stakeholder interests and perspectives that can rather be made explicit in qualitative terms. Likewise, methods including qualitative information only consider elements associated with benefit estimation, that is, positive aspects of the project, but neglect costs or negative aspects. As a result, the prioritization process is driven by a partial view of constraints. Such methods also fail at capturing and combining expert knowledge that decision-makers can bring into the decision-making process. In this research, we propose a novel method for software requirements prioritization, which facilitates incorporating experts' qualitative assessment at the outset of the prioritization process and considers both benefit and cost constraints. Details of the method are presented, together with a case study describing a real application scenario. Recommendations and guidelines regarding the application of the method are proposed based on the results of the case study.
+SN  - 2169-3536
+PY  - 2022
+VL  - 10
+SP  - 131772
+EP  - 131787
+DO  - 10.1109/ACCESS.2022.3230152
+AN  - WOS:000903427300001
+ER  -
+
+TY  - CPAPER
+AU  - Qaddoura, R
+AU  - Abu-Srhan, A
+AU  - Qasem, MH
+AU  - Hudaib, A
+ED  - Awajan, A
+ED  - Shaout, A
+TI  - Requirements Prioritization Techniques Review and Analysis
+T2  - 2017 INTERNATIONAL CONFERENCE ON NEW TRENDS IN COMPUTING SCIENCES (ICTCS)
+CP  - International Conference on New Trends in Computing Sciences (ICTCS)
+AB  - Requirements prioritization is considered as one of the most important activities in the requirement engineering process. This paper gives an overview of the requirements prioritization activities and techniques. It also presents how data mining and machine learning techniques have been used to prioritize the software project requirements. A comparison between these techniques is also presented.
+SN  - 978-1-5386-0527-1
+PY  - 2017
+SP  - 258
+EP  - 263
+DO  - 10.1109/ICTCS.2017.55
+AN  - WOS:000425843800044
+ER  -
+
+TY  - JOUR
+AU  - Radwan, AM
+AU  - Abdel-Fattah, MA
+AU  - Mohamed, W
+TI  - Smart Agile Prioritization and Clustering: An AI-Driven Approach for Requirements Prioritization
+T2  - IEEE ACCESS
+AB  - In Agile software development, requirements prioritization plays a crucial role in ensuring that critical functionalities are delivered efficiently. Traditional prioritization methods often suffer from scalability limitations, lack of automation, and difficulty in handling dependencies. This paper proposes Smart Agile Prioritization and Clustering (SAPC), an AI-driven approach that enhances requirements prioritization by leveraging Natural Language Processing (NLP), BERT embeddings, graph-based dependency modeling, and optimization techniques. The proposed model extracts and processes textual requirements, constructs a dependency graph to model interrelations, and applies PageRank to compute requirement importance. Feature fusion and dimensionality reduction using Uniform Manifold Approximation and Projection (UMAP) facilitate clustering, while Particle Swarm Optimization (PSO) determines the optimal number of clusters for efficient backlog prioritization. The effectiveness of SAPC is evaluated using functional requirements extracted from Software Requirement Specifications (SRS), product backlogs, and customer requests, along with a benchmark dataset for validation. Various machine learning algorithms are tested, with KNN and Random Forest demonstrating the highest accuracy and lowest Mean Squared Error (MSE), outperforming traditional prioritization techniques. The results highlight the potential of AI-based methods in automating and optimizing backlog management within Agile methodologies, offering a scalable and data-driven approach to enhanced requirements prioritization.
+SN  - 2169-3536
+PY  - 2025
+VL  - 13
+SP  - 127335
+EP  - 127350
+DO  - 10.1109/ACCESS.2025.3589959
+AN  - WOS:001536742300046
+ER  -
+
+TY  - JOUR
+AU  - Shahane, D
+AU  - Patil, BD
+AU  - Kharat, P
+AU  - Shinde-Pawar, M
+AU  - Patil, VV
+TI  - AI-driven optimization model for software requirement prioritization
+T2  - JOURNAL OF INFORMATION & OPTIMIZATION SCIENCES
+AB  - Manual Software requirements engineering has encountered significant challenges related to time overhead, high human effort, susceptibility to errors, and limited scalability for dynamic change handling, ranking and prioritization of non-functional requirements and requirements change requests. This study proposes an adaptive, dynamic, scalable, and AI-driven optimization model for software requirements scaling and prioritization using advanced machine learning and hybrid AI-based prioritization to improve accuracy and efficiency in requirement decision-making. The proposed approach employs hybrid AI-driven framework integrating machine learning models for requirement classification and prediction, natural language processing for text processing, optimization-based scoring for ranking and prioritization, and domain-aware AI models. Software Requirements Prioritization and Change Management Model (SRPCMM) embed AI-driven analysis across requirement engineering phases, enabling optimization-based scoring and dynamic re-prioritization, Natural Language Processing (NLP)-based ambiguity reduction, and efficient change management. A novel risk-adjusted weighted priority scoring mechanism supports realistic and integrated criteria-driven evaluation. The experimental evaluation on an industrial software dataset has shown a 25-30% improvement in prioritization accuracy. The proposed model addresses key limitations of traditional requirement engineering by enabling integrated, automated, and intelligent decision-making processes.
+SN  - 0252-2667
+SN  - 2169-0103
+DA  - JUL
+PY  - 2026
+VL  - 47
+IS  - 7
+SP  - 2789
+EP  - 2806
+DO  - 10.47974/JIOS-2366
+AN  - WOS:001860557200020
+ER  -
+
+TY  - CPAPER
+AU  - Ejnioui, A
+AU  - Otero, CE
+AU  - Qureshi, AA
+A1  - IEEE
+TI  - Software Requirement Prioritization Using Fuzzy Multi-attribute Decision Making
+T2  - 2012 IEEE CONFERENCE ON OPEN SYSTEMS (ICOS 2012)
+CP  - IEEE Conference on Open Systems (ICOS) / IEEE Symposium on E-Learning, E-Management and E-Services (IS3e)
+AB  - Although many approaches have been proposed to prioritize requirements in software projects, almost none has been widely adopted. This is mostly due to their complexity, time commitment, lack of consistency, or implementation difficulties. This paper proposes a novel approach to do so that is practical, easy to implement and can show a reasonable level of consistency. In addition, it takes in consideration the imprecise nature of requirements and quality attributes by modeling the latter as fuzzy variables. The problem of prioritizing requirements is formulated as a fuzzy multi-attribute decision problem in which the expected value operator is used to rank the alternatives listed in the problem formulation. This approach can be easily extended to include other quality attributes as well as customized to fit the needs of most software projects.
+SN  - 2381-3474
+SN  - 978-1-4673-1046-8
+SN  - 978-1-4673-1044-4
+PY  - 2012
+SP  - 217
+EP  - 222
+AN  - WOS:000316560200038
+ER  -
+
+TY  - CPAPER
+AU  - Nazir, F
+AU  - Butt, WH
+AU  - Anwar, MW
+AU  - Khattak, MAK
+ED  - Kim, K
+ED  - Joukov, N
+TI  - The Applications of Natural Language Processing (NLP) for Software Requirement Engineering - A Systematic Literature Review
+T2  - INFORMATION SCIENCE AND APPLICATIONS 2017, ICISA 2017
+CP  - iCatse International Conference on Information Science and Applications (ICISA)
+AB  - Natural Language Processing (NLP) is a well-known technique of artificial intelligence to extract the elements of concerns from raw plain text information. It can be utilized to process the early software requirements in order to achieve the goals like requirement prioritization and classification (functional and non-functional). To the best of our knowledge, no research work is available yet to examine and summarize the utilization of NLP in the domain of Software Requirement Engineering (SRE). Therefore, in this paper, we investigate the applications of NLP in the context of SRE. A Systematic Literature Review (SLR) is carried out to select 27 studies published during 2002-2016. Consequently, 6 NLP techniques and 14 existing tools are identified. Furthermore, 9 tools and 2 algorithms, proposed by the researchers, are presented. It has been concluded that the NLP techniques and tools are highly supportive to accelerate the SRE process. However, some manual operations are still required on initial plain text software requirements before applying the desired NLP techniques.
+SN  - 1876-1100
+SN  - 1876-1119
+SN  - 978-981-10-4154-9
+SN  - 978-981-10-4153-2
+PY  - 2017
+VL  - 424
+SP  - 485
+EP  - 493
+DO  - 10.1007/978-981-10-4154-9_56
+AN  - WOS:000425796900056
+ER  -
+
+TY  - JOUR
+AU  - Belcevic, M
+AU  - Pamucar, D
+TI  - The great divide: An empirical study of the gap between AI-driven and traditional product backlog prioritization
+T2  - ARRAY
+AB  - Product backlog prioritization is a crucial step in development of software, commonly performed by product managers (PM), product owners (PO), or other product professionals. Traditional prioritization methods used in practice have different challenges, like biases or a lack of efficiency. Many alternative methods are developed in academia, but remain largely unused in industry practice. This could be because of a lack of exposure and science communication, technology challenges, or inertia. This research addresses the existing gap through a hybrid approach: systematic literature review (SLR) and survey. The SLR uncovers a wealth of prioritization methods and classifies them into nine methodological groups. The survey of 307 product professionals, with 287 qualifying for final analysis based on recent prioritization experience, shows important trends related to satisfaction and use levels of traditional methods, as well as AI/ML-based methods. Conventional methods such as MoSCoW, RICE, and WSJF are most common, but satisfaction levels vary. Only 7.3% respondents frequently use AI and ML methods; however, 63.4% are open to trying them in the future, which shows potential for future adoption. This research calls for a better alignment between scholarly innovation and industry practice, and its findings provide an empirical basis for understanding backlog prioritization trends.
+SN  - 2590-0056
+DA  - JUL
+PY  - 2026
+VL  - 30
+C7  - 100895
+DO  - 10.1016/j.array.2026.100895
+AN  - WOS:001780526300001
+ER  -
+
+TY  - CPAPER
+AU  - de Vaca, MAMC
+AU  - Sánchez-García, AJ
+AU  - Ocharán-Hernández, JO
+AU  - Domínguez-Isidro, S
+ED  - Juarez-Ramirez, R
+ED  - Fernandez, CFY
+ED  - Jimenez, S
+ED  - Ramirez-Noriega, A
+ED  - Guerra-Garcia, C
+ED  - Sandoval, GL
+ED  - Hernandez-Ocharan, JO
+ED  - Aispuro-Felix, E
+ED  - Kumar, A
+ED  - Pardo, MAP
+TI  - A Swarm Intelligence-Based Method for Requirements Prioritization Using Particle Swarm Optimization and the Analytic Hierarchy Process
+T2  - 2025 13TH INTERNATIONAL CONFERENCE IN SOFTWARE ENGINEERING RESEARCH AND INNOVATION, CONISOFT
+CP  - 13th International Conference in Software Engineering Research and Innovation-CONISOFT
+AB  - Requirements prioritization is a critical process in software engineering, often relying on structured decisionmaking techniques such as the Analytic Hierarchy Process (AHP). However, maintaining consistency in AHP pairwise comparison matrices can be challenging, particularly when generated manually. This study proposes the use of Particle Swarm Optimization (PSO) as an automated strategy to optimize AHP matrices with respect to their inconsistency levels, improving decision reliability while reducing cognitive effort. The proposed algorithm was evaluated using the RALIC dataset, a validated benchmark in requirements engineering. Thirty independent runs were conducted using a fixed optimal parameter configuration and varying random seeds to assess convergence behavior and performance stability. Results indicate that PSO consistently produces low inconsistency values with limited variance across runs. The best solutions achieved inconsistency levels below 0.42, and the average standard deviation remained under 0.07, highlighting the robustness of the method. This research contributes to the field by showing that PSO can automate the generation of consistent AHP matrices, thereby supporting more reliable software requirement decisions.
+SN  - 979-8-3315-6728-6
+SN  - 979-8-3315-6729-3
+PY  - 2025
+SP  - 46
+EP  - 53
+DO  - 10.1109/CONISOFT66928.2025.00017
+AN  - WOS:001711610500006
+ER  -
+
+TY  - CPAPER
+AU  - Tzimos, D
+AU  - Gerogiannis, VC
+AU  - Son, LH
+AU  - Karageorgos, A
+ED  - Vassilakopoulos, MG
+ED  - Karanikolas, NN
+TI  - A Recommender System based on Intuitionistic Fuzzy Sets for Software Requirements Prioritization
+T2  - 25TH PAN-HELLENIC CONFERENCE ON INFORMATICS WITH INTERNATIONAL PARTICIPATION (PCI2021)
+CP  - 25th Pan-Hellenic Conference on Informatics with International Participation (PCI)
+AB  - Requirements Prioritization (RP) is an important activity in requirements engineering aiming to give priority and order to requirements for implementation in the next version of a software project. RP is applied iteratively, according to various prioritization criteria, by multiple project stakeholders who may have different roles, needs and knowledge. In large-scale software projects, where the set of candidate requirements is large, stakeholders may not be interested in evaluating all requirements and they may not have the expertise, the time or the willingness to consider all candidate requirements. Recommender Systems (RS) can be a useful solution to information overload when stakeholders have to evaluate a large number of alternatives. During evaluation of requirements, it is often practically impossible to ensure that all stakeholders have complete knowledge on all requirements. Thus, stakeholders may show some degree of uncertainty and hesitation, as it is difficult to precisely evaluate each requirement according to each prioritization criterion. The intuitionistic Fuzzy Sets (IFSs) are an extension of fuzzy sets which can deal with stakeholders' uncertainty and hesitation regarding the prioritization criteria importance and requirements ratings. The aim of this paper is to present an RS approach based on the collaborative filtering technique to effectively provide suggestions to stakeholders while prioritizing requirements. The proposed RS approach is tested using a publicly available large dataset of software requirements and the results show an improved performance.
+SN  - 978-1-4503-9555-7
+PY  - 2021
+SP  - 466
+EP  - 471
+DO  - 10.1145/3503823.3503908
+AN  - WOS:000927593100085
+ER  -
+
+TY  - CPAPER
+AU  - Gerogiannis, VC
+AU  - Fitsilis, P
+AU  - Kakarontzas, G
+AU  - Born, C
+ED  - Karanikolas, NN
+ED  - Mamalis, B
+TI  - Handling Vagueness and Subjectivity in Requirements Prioritization
+T2  - 22ND PAN-HELLENIC CONFERENCE ON INFORMATICS (PCI 2018)
+CP  - 22nd Pan-Hellenic Conference on Informatics (PCI)
+AB  - This paper presents a novel requirements prioritization (RP) method which complements ad-hoc ranking approaches and ordinal scale-based RP techniques with capabilities of handing the vague and subjective perceptions that stakeholders have when they rank candidate requirements. To consider the indeterminacy and the lack of knowledge of stakeholders, the suggested method represents requirements' rankings with Intuitionistic Fuzzy Sets. The final priority list of requirements with respect to the prioritization criteria is derived by applying a multi-criteria decision method that is based on objective criteria weights. The larger the hesitation associated with a requirements ranking according to a chosen criterion, the smaller would be the weight of this criterion for the calculation of the final priority list. Through a case study, we demonstrate that the method is suitable for prioritizing requirements in an agile development process.(1)
+SN  - 978-1-4503-6610-6
+PY  - 2018
+SP  - 150
+EP  - 155
+DO  - 10.1145/3291533.3291574
+AN  - WOS:000515837600028
+ER  -
+
+TY  - JOUR
+AU  - Perini, A
+AU  - Susi, A
+AU  - Avesani, P
+TI  - A Machine Learning Approach to Software Requirements Prioritization
+T2  - IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
+AB  - Deciding which, among a set of requirements, are to be considered first and in which order is a strategic process in software development. This task is commonly referred to as requirements prioritization. This paper describes a requirements prioritization method called Case-Based Ranking (CBRank), which combines project's stakeholders preferences with requirements ordering approximations computed through machine learning techniques, bringing promising advantages. First, the human effort to input preference information can be reduced, while preserving the accuracy of the final ranking estimates. Second, domain knowledge encoded as partial order relations defined over the requirement attributes can be exploited, thus supporting an adaptive elicitation process. The techniques CBRank rests on and the associated prioritization process are detailed. Empirical evaluations of properties of CBRank are performed on simulated data and compared with a state-of-the-art prioritization method, providing evidence of the method ability to support the management of the tradeoff between elicitation effort and ranking accuracy and to exploit domain knowledge. A case study on a real software project complements these experimental measurements. Finally, a positioning of CBRank with respect to state-of-the-art requirements prioritization methods is proposed, together with a discussion of benefits and limits of the method.
+SN  - 0098-5589
+SN  - 1939-3520
+DA  - APR
+PY  - 2013
+VL  - 39
+IS  - 4
+SP  - 445
+EP  - 461
+DO  - 10.1109/TSE.2012.52
+AN  - WOS:000316618800001
+ER  -
+
+TY  - CPAPER
+AU  - Lima, DC
+AU  - Freitas, F
+AU  - Campos, G
+AU  - Souza, J
+ED  - Cohen, MB
+ED  - Cinneide, MO
+TI  - A Fuzzy Approach to Requirements Prioritization
+T2  - SEARCH BASED SOFTWARE ENGINEERING
+CP  - 3rd International Symposium on Search-Based Software Engineering, SSBSE 2011
+AB  - One of the most important issues in a software development project is the requirements prioritization. This task is used to indicate an order for the implementation of the requirements. This problem has uncertain aspects, therefore Fuzzy Logic concepts can be used to properly represent and tackle the task. The objective of this work is to present a formal framework to aid the decision making in prioritizing requirements in a software development process, including ambiguous and vague data.
+SN  - 0302-9743
+SN  - 978-3-642-23715-7
+PY  - 2011
+VL  - 6956
+SP  - 64
+EP  - 69
+AN  - WOS:000306979300008
+ER  -
+
+TY  - CPAPER
+AU  - Ahmad, KS
+AU  - Ahmad, N
+AU  - Tahir, H
+AU  - Khan, S
+A1  - IEEE
+TI  - Fuzzy_MoSCoW: A Fuzzy based MoSCoW Method for the Prioritization of Software Requirements
+T2  - 2017 INTERNATIONAL CONFERENCE ON INTELLIGENT COMPUTING, INSTRUMENTATION AND CONTROL TECHNOLOGIES (ICICICT)
+CP  - International Conference on Intelligent Computing, Instrumentation and Control Technologies (ICICICT)
+AB  - After elicitation of software requirements, prioritization of software requirements is an important issue of requirements elicitation process. Different methods have been developed for the prioritization of the software requirements like analytic hierarchy process, TOPSIS, MoSCoW, etc. Among these methods, MoSCoW method has received less attention by software requirements engineering community that how to apply the MoSCoW method under fuzzy environment for software requirements prioritization (SRP). Therefore, to address the above issue, we proposed a method for SRPusing fuzzy based MoSCoW method. Finally, we explain the proposed method with the help of Library Management System, as a case study.
+SN  - 978-1-5090-6106-8
+PY  - 2017
+SP  - 433
+EP  - 437
+AN  - WOS:000443206600072
+ER  -
+
+TY  - JOUR
+AU  - Ais, RC
+AU  - De Souza, ÉF
+AU  - Souza, ACC
+TI  - Requirements prioritization in the software industry: Insights from a practitioner survey
+T2  - JOURNAL OF SYSTEMS AND SOFTWARE
+AB  - Context: Requirements prioritization is a critical activity in software engineering, enabling teams to define the order in which features are implemented to maximize value and meet stakeholder needs. Despite a broad spectrum of prioritization techniques proposed in the literature, there remains limited understanding of how these methods are actually applied in practice. Objective: This study investigates how requirements prioritization is carried out in the Brazilian software industry, identifying commonly used techniques, key decision criteria, practical challenges, and trends in adoption. Method: A survey was conducted with 57 professionals from diverse roles and organizations, including developers, product owners, and analysts. Data were analyzed using both quantitative (descriptive statistics) and qualitative (thematic coding) techniques. Results: The findings indicate a predominant use of simple methods such as MoSCoW and GUT, with limited adoption of advanced techniques, including those based on artificial intelligence. Prioritization practices are highly context-dependent, shaped by team maturity, organizational structure, and stakeholder involvement. Key challenges include conflicting stakeholder priorities, communication gaps, and dynamic requirements. Conclusion: Requirements prioritization remains more of a collaborative and organizational process than a purely technical one. The gap between academic techniques and industrial adoption persists, pointing to the need for more practical, adaptable solutions. Contributions: This study offers empirical insights into how prioritization is practiced in industry and provides guidance for researchers and tool developers aiming to align academic proposals with real-world needs.
+SN  - 0164-1212
+SN  - 1873-1228
+DA  - JUL
+PY  - 2026
+VL  - 237
+C7  - 112845
+DO  - 10.1016/j.jss.2026.112845
+AN  - WOS:001731841400001
+ER  -
+
+TY  - CPAPER
+AU  - Ijaz, KB
+AU  - Inayat, I
+AU  - Daneva, M
+AU  - Bukhsh, FA
+ED  - Shishkov, B
+TI  - Value-Based Fuzzy Approach for Non-functional Requirements Prioritization
+T2  - BUSINESS MODELING AND SOFTWARE DESIGN (BMSD 2021)
+CP  - 11th International Symposium on Business Modeling and Software Design (BMSD)
+AB  - Non-functional requirements (NFRs) are often addressed late in a project and, in turn, can get less attention in the requirements prioritization (RP) process. For various reasons, RP may happen based on functional requirements (FRs) only. While many approaches for prioritizing NFRs have been published, these are known also for some limitations, e.g. not being scalable, being domainspecific and not able to cope with changing requirements. In this paper, we proposes a value-based fuzzy approach for prioritizing NFRs together with FRs. Our proposed approach takes into account (1) the relationships of NFRs with FRs using experts' evaluations and fuzzy logic, and (2) the dependencies among both types of requirements and also the interdependencies that particularly exist among the NFRs themselves. We evaluated our proposal by conducting a real-world case study of an ATM system. We also compared the list of prioritized NFRs with the list of NFRs prioritized by different stakeholders on the basis of classification factors. The results of applying the proposed approach on NFRs of ATM system show that the approach produces a conflict-free and consistent list of prioritized
+SN  - 1865-1348
+SN  - 1865-1356
+SN  - 978-3-030-79976-2
+SN  - 978-3-030-79975-5
+PY  - 2021
+VL  - 422
+SP  - 330
+EP  - 342
+DO  - 10.1007/978-3-030-79976-2_21
+AN  - WOS:000841498500021
+ER  -
+
+TY  - JOUR
+AU  - Shao, F
+AU  - Peng, R
+AU  - Lai, H
+AU  - Wang, BC
+TI  - DRank: A semi-automated requirements prioritization method based on preferences and dependencies
+T2  - JOURNAL OF SYSTEMS AND SOFTWARE
+CP  - 40th Annual IEEE Computer Software and Applications Conference Symposium (COMPSAC) / Symposium on Software Engineering Technology and Applications (SETA)
+AB  - There are many types of dependencies between software requirements, such as the contributions dependencies (Make, Some+, Help, Break, Some-, Hurt) and business dependencies modeled in the i* framework. However, current approaches for prioritizing requirements seldom take these dependencies into consideration, because it is difficult for stakeholders to prioritize requirements considering their preferences as well as the dependencies between requirements. To make requirement prioritization more practical, a method called DRank is proposed. DRank has the following advantages: 1) a prioritization evaluation attributes tree is constructed to make the ranking criteria selection easier and more operable; 2) RankBoost is employed to calculate the subjective requirements prioritization according to stakeholder preferences, which reduces the difficulty of evaluating the prioritization; 3) an algorithm based on the weighted PageRank is proposed to analyze the dependencies between requirements, allowing the objective dependencies to be automatically transformed into partial order relations; and 4) an integrated requirements prioritization method is developed to amend the stakeholders' subjective preferences with the objective requirements dependencies and make the process of prioritization more reasonable and applicable. A controlled experiment performed to validate the effectiveness of DRank based on comparisons with Case Based Ranking, Analytical Hierarchy Process, and EVOLVE. The results demonstrate that DRank is less time-consuming and more effective than alternative approaches. A simulation experiment demonstrates that taking requirement dependencies into consideration can improve the accuracy of the final prioritization sequence. (C) 2016 Elsevier Inc. All rights reserved.
+SN  - 0164-1212
+SN  - 1873-1228
+DA  - APR
+PY  - 2017
+VL  - 126
+SP  - 141
+EP  - 156
+DO  - 10.1016/j.jss.2016.09.043
+AN  - WOS:000395226000011
+ER  -
+
+TY  - JOUR
+AU  - Jamasb, B
+AU  - Khayami, SR
+AU  - Akbari, R
+AU  - Taheri, R
+TI  - An Automated Framework for Prioritizing Software Requirements
+T2  - ELECTRONICS
+AB  - Requirement Engineering (RE) is a critical phase in software development, integral to the successful execution of projects. The initial stage of RE involves requirement elicitation and analysis, where the prioritization of requirements is critical. Traditional methods of requirement prioritization (RP) are diverse, each presenting unique challenges. In response to the challenges of traditional methods, this paper proposes an entirely automated framework designed to eliminate the disadvantages associated with excessive stakeholder involvement. This innovative framework processes raw natural language inputs directly, applying a three-phase approach to systematically assign priority numbers to each requirement. The first phase preprocesses the input to standardize and prepare the data, the second phase employs advanced machine learning algorithms to analyze and rank the requirements, and the third phase consolidates the results to produce a final prioritized list. The effectiveness of this method was tested using the RALIC (Replacement Access, Library, and ID Card) dataset, a well-known benchmark in the field of requirement engineering. The results confirm that our automated approach not only enhances the efficiency and objectivity of the prioritization process but also scales effectively across diverse and extensive sets of requirements. This framework represents a significant advancement in the field of software development, offering a robust alternative to traditional, subjective methods of requirement prioritization.
+SN  - 2079-9292
+DA  - MAR 20
+PY  - 2025
+VL  - 14
+IS  - 6
+C7  - 1220
+DO  - 10.3390/electronics14061220
+AN  - WOS:001453860600001
+ER  -
+
+TY  - JOUR
+AU  - Poudel, P
+AU  - Pa, NC
+AU  - Mohamed, AY
+TI  - Context-Aware Requirements Prioritization Using Integrated Regression Learning with Ordinal Neural Modeling and Roberta
+T2  - INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS
+AB  - Effective prioritization of software requirements is essential for reducing project risks, optimizing resource allocation, and ensuring timely delivery. Conventional approaches such as Analytic Hierarchy Process (AHP) and MoSCoW often suffer from subjectivity, inefficiency, and poor scalability, making them unsuitable for large-scale projects. Although machine learning (ML) based methods improve scalability, they frequently overlook critical contextual factors such as risk, urgency, implementation effort, and inter-requirement dependencies. To address this gap, this study proposes a new machine learning based context aware software requirements prioritization system. In the proposed system, a pre-trained RoBERTa model and an ordinal neural regression model are employed to infer contextual features including technical risk, complexity, urgency, business value, implementation effort, requirement stability, stakeholder criticality, security sensitivity, and inter-requirement dependencies directly from requirement statements. These inferred features are then used as inputs to a supervised multiple regression model (XGBoost), which generates continuous priority scores for each requirement, with higher scores reflecting higher implementation priority. To ensure transparency, SHAP-based feature attribution is applied for feature importance analysis, and a feedback integration mechanism allows stakeholders to iteratively refine prioritization outcomes, thus in-turn retraining the core prioritization model. Empirical validation against three domain experts across five projects from different application domains demonstrates strong alignment, with Spearman rank correlations between 0.6 and 0.75, Mean Absolute Error (MAE) around 0.10, and Top 5 Match Rates up to 0.80. The results confirm that the proposed system provides a scalable, explainable, and context aware requirements prioritization mechanism suitable for real-world software engineering projects.
+SN  - 2158-107X
+SN  - 2156-5570
+PY  - 2025
+VL  - 16
+IS  - 12
+SP  - 973
+EP  - 983
+DO  - 10.14569/IJACSA.2025.0161293
+AN  - WOS:001659164000001
+ER  -
+
+TY  - CPAPER
+AU  - Haider, W
+AU  - Hafeez, Y
+AU  - Ali, S
+AU  - Jawad, M
+AU  - Ahmad, FB
+AU  - Rafi, MN
+A1  - IEEE
+TI  - Improving Requirement Prioritization and Traceability using Artificial Intelligence Technique for Global Software Development
+T2  - 2019 22ND IEEE INTERNATIONAL MULTI TOPIC CONFERENCE (INMIC)
+CP  - 22nd IEEE International Multi Topic Conference (INMIC)
+AB  - Global software development (GSD) organizations encouraged to improve software quality of products. The GSD used highly skilled and advance technology at one place through the internet. The main challenges face in GSD with benefits are communication, coordination and control. These issues create ambiguities and incompleteness in requirements prioritization and traceability process due to lots of stakeholders and human efforts involved. Therefore, we proposed a framework to improve requirements prioritization and traceability process using artificial intelligent technique. The framework was evaluated using experiment and compared with existing solutions. Results described that proposed framework significantly improved requirements prioritization and traceability with less human interaction to reduce GSD challenges.
+SN  - 978-1-7281-4001-8
+PY  - 2019
+SP  - 197
+EP  - 204
+DO  - 10.1109/inmic48123.2019.9022775
+AN  - WOS:000568637600040
+ER  -
+
+TY  - JOUR
+AU  - Saeeda, H
+AU  - Dong, JY
+AU  - Wang, Y
+AU  - Abid, MA
+TI  - A proposed framework for improved software requirements elicitation process in SCRUM: Implementation by a real-life Norway-based IT project
+T2  - JOURNAL OF SOFTWARE-EVOLUTION AND PROCESS
+AB  - Software requirement engineering (SRE) is the initial stage of the software engineering process and entails several challenges relating to the identification, implementation, evolution, and management of requirements for the development of software systems that meet the desired functionality quality standards. Agile software development (ASD) is a well-known software development process that follows a lightweight and adaptive methodology to support the incremental development of software systems. Since the ASD follows an adaptive procedure (ie, a flexible, nanostructured, and dynamic approach) of software development, it becomes challenging to perform SRE that follows a structured approach for managing software requirements throughout the life cycle of software development. The primary challenges for SRE, while pursuing an ASD, include, but are not limited to, identification of incomplete requirements, implementation of vague requirements, prioritization of secondary functional requirements, and compromise on users' involvement that negatively impacts the software system's functionality and quality. To overcome these challenges, some of the recent research efforts have focused on managing different phases of SRE during software development using the ASD. However, there is a lack of solutions that provide software engineers/practitioners with a solution. Besides, frameworks to effectively manage all the phases of SRE as per the needs of the ASD are needed. We propose a framework that unifies joint requirements document (JRD) and SCRUM to incrementally (a) identify, (b) implement, (c) evolve, and (d) manage system requirements throughout the software development cycle. We have used the action research method to qualitatively validate the proposed framework based on data and user requirements collected from a product-focused (multinational) Norway-based software company. The results of the validation are based on statistical analysis that reflects the usefulness of the proposed framework for SRE in ASD-based software engineering and development. Future research is the possible application of a machine learning approach (es) in the intended context for agile requirements elicitations.
+SN  - 2047-7473
+SN  - 2047-7481
+DA  - JUL
+PY  - 2020
+VL  - 32
+IS  - 7
+C7  - e2247
+DO  - 10.1002/smr.2247
+C6  - FEB 2020
+AN  - WOS:000511174200001
+ER  -
+
+TY  - JOUR
+AU  - Amelia, T
+AU  - Mohamed, R
+TI  - Reprocolla: Requirements Prioritisation Model with Collaboration Perspectives Based on Cost-Value Approach
+T2  - JOURNAL OF INFORMATION AND COMMUNICATION TECHNOLOGY-MALAYSIA
+AB  - The process of ranking requirements in software development is made up of various criteria and numerous stakeholders, which are properly selected for the effective prioritisation of software requirements. These requirements have encountered several challenges, including lack of scalability, complexity of pairwise comparisons and biases due to the cognitive load on stakeholders. Therefore, this research aimed to investigate and find solutions to improve the software prioritisation process using the Reprocolla model. The model was built by weighing the criteria in terms of benefits, opportunities, costs,
+   and risks (BOCR) classification, which were then calculated using the fuzzy analytic hierarchy process (FAHP) method. Furthermore, the selection of alternatives was computed using the fuzzy technique for order preference using the similarity to an ideal solution (FTOPSIS) method. The success of Reprocolla was evaluated using seven datasets based on real projects and compared with the two existing methods for prioritising requirements, FAHP and FTOPSIS. The experiment results used inferential and descriptive statistics approaches with three indicators: accuracy, time consumption, and ease of use. Based on the three indicators mentioned above, the inferential statistics showed no significant difference between the perspectives of clients and developers. Whereas, descriptive statistics found that Reprocolla is more accurate, consumes less time, and has the highest ease of use percentage. The result showed that as stakeholders' satisfaction level increases, the software development process becomes more accurate, thereby leading to a decrease in time consumption and a rise in ease of usage. The result also showed that the development of the Reprocolla tool, a collaboration between humans and machines, enhanced the effectiveness of the requirements prioritisation process.
+SN  - 1675-414X
+SN  - 2180-3862
+DA  - APR
+PY  - 2024
+VL  - 23
+IS  - 2
+SP  - 211
+EP  - 252
+DO  - 10.32890/jict2024.23.2.3
+AN  - WOS:001231762500003
+ER  -
+
+TY  - JOUR
+AU  - Kailasam, JK
+AU  - Nalliah, R
+AU  - Muthusamy, SN
+AU  - Manoharan, P
+TI  - MLBRSA: Multi-Learning-Based Reptile Search Algorithm for Global Optimization and Software Requirement Prioritization Problems
+T2  - BIOMIMETICS
+AB  - In the realm of computational problem-solving, the search for efficient algorithms tailored for real-world engineering challenges and software requirement prioritization is relentless. This paper introduces the Multi-Learning-Based Reptile Search Algorithm (MLBRSA), a novel approach that synergistically integrates Q-learning, competitive learning, and adaptive learning techniques. The essence of multi-learning lies in harnessing the strengths of these individual learning paradigms to foster a more robust and versatile search mechanism. Q-learning brings the advantage of reinforcement learning, enabling the algorithm to make informed decisions based on past experiences. On the other hand, competitive learning introduces an element of competition, ensuring that the best solutions are continually evolving and adapting. Lastly, adaptive learning ensures the algorithm remains flexible, adjusting the traditional Reptile Search Algorithm (RSA) parameters. The application of the MLBRSA to numerical benchmarks and a few real-world engineering problems demonstrates its ability to find optimal solutions in complex problem spaces. Furthermore, when applied to the complicated task of software requirement prioritization, MLBRSA showcases its capability to rank requirements effectively, ensuring that critical software functionalities are addressed promptly. Based on the results obtained, the MLBRSA stands as evidence of the potential of multi-learning, offering a promising solution to engineering and software-centric challenges. Its adaptability, competitiveness, and experience-driven approach make it a valuable tool for researchers and practitioners.
+SN  - 2313-7673
+DA  - DEC
+PY  - 2023
+VL  - 8
+IS  - 8
+C7  - 615
+DO  - 10.3390/biomimetics8080615
+AN  - WOS:001130747700001
+ER  -
+
+TY  - CPAPER
+AU  - Iuonas, CF
+AU  - Titu, AM
+AU  - Iuonas, ID
+ED  - Karabegovic, I
+ED  - Kovacevic, A
+ED  - Mandzuka, S
+TI  - Dynamic Requirement Prioritization in Software Development Using Artificial Intelligence
+T2  - NEW TECHNOLOGIES, DEVELOPMENT AND APPLICATION VIII, VOL 2
+CP  - 11th International Conference on New Technologies Development and Application-NT-Annual
+AB  - The rapid evolution of software development methods needs flexible ways to prioritize requirements. Traditional approaches often fail to manage the complexity and changing needs of modern projects. This paper explores how Artificial Intelligence (AI) changes requirement prioritization by offering adaptable, data-driven solutions. The study discusses key AI methods, their use in agile workflows, and their effect on project efficiency and risk reduction. Additionally, this research initiates further analysis to ensure data verification within projects, aiming to establish stable datasets as a foundation for effective AI implementation in prioritization processes.
+SN  - 2367-3370
+SN  - 2367-3389
+SN  - 978-3-031-95197-8
+SN  - 978-3-031-95196-1
+PY  - 2025
+VL  - 1483
+SP  - 75
+EP  - 84
+DO  - 10.1007/978-3-031-95197-8_9
+AN  - WOS:001550960100009
+ER  -
+
+TY  - JOUR
+AU  - Nazim, M
+AU  - Arif, M
+AU  - Mohammad, CW
+AU  - Sadiq, M
+TI  - Generating large dataset for software requirements prioritization and selection under fuzzy environment
+T2  - JOURNAL OF INFORMATION & OPTIMIZATION SCIENCES
+AB  - Requirements elicitation is a key sub-process of requirements engineering in which various types of software requirements such as functional and non-functional requirements, testing requirements etc., are identified according to the needs of the stakeholders. After the completion of the requirements elicitation process, there may be a large set of requirements and practically it is not possible to implement all requirements due to budget, time and other constraints of an organization. Under this situation, software developers select the highest ranked software requirements from the list of the elicited software requirements for different releases of software so that a successful software product can be developed. The selection of software requirements for different releases is a difficult task because it requires the participation of various stakeholders. In the field of science and engineering, datasets play an important role during experimental work. Based on our review, we found that in the literature of software engineering less attention is given on the generation of the datasets particularly in the domain of software requirements prioritization and selection (SRPS). Therefore, to address this issue, in this paper we present a four-step method for generating the dataset for SRPS research, i.e. (a) identification of stakeholders, (b) elicitation of software requirements using the goal-oriented concept, (c) formation of decision maker committee and (d) evaluation of the functional requirements and non-functional requirements by decision makers under fuzzy environment. The proposed method has been applied to generate the dataset for the requirements of an institute examination system.
+SN  - 0252-2667
+SN  - 2169-0103
+PY  - 2023
+VL  - 44
+IS  - 2
+SP  - 285
+EP  - 299
+DO  - 10.47974/JIOS-1290
+AN  - WOS:001032757800008
+ER  -
+
+TY  - JOUR
+AU  - McZara, J
+AU  - Sarkani, S
+AU  - Holzer, T
+AU  - Eveleigh, T
+TI  - Software requirements prioritization and selection using linguistic tools and constraint solvers-a controlled experiment
+T2  - EMPIRICAL SOFTWARE ENGINEERING
+AB  - Implementing the entire set of requirements for a software system is often not feasible owing to time and resource limitations. A key driver for successful delivery of any software system is the ability to prioritize the large number of requirements. Prioritization of requirements is a key challenge because current methods are not scalable to handle a realistic number of requirements. Current methods for requirements prioritization in market-driven software development projects are neither sufficient nor proven. A prioritization technique that is more time-efficient, accurate, and easier to implement for large-scale projects than current practices is needed. We address these challenges with a prioritization method that incorporates the use of a linguistic tool and constraint solver. In this paper we propose a method, referred to as SNIPR, for requirements prioritization and selection based on natural language processing and satisfiability modulo theories solvers. We present a controlled experiment in which 40 systems engineers prioritized and selected 20 requirements from a list of 100 using SNIPR and the weighted sum model. Results show that the SNIPR method consumes less time, improves selection accuracy, and is easier to perform than the weighted sum model. These results motivate further research using linguistic tools and constraint solvers for the prioritization of large sets of requirements.
+SN  - 1382-3256
+SN  - 1573-7616
+DA  - DEC
+PY  - 2015
+VL  - 20
+IS  - 6
+SP  - 1721
+EP  - 1761
+DO  - 10.1007/s10664-014-9334-8
+AN  - WOS:000363032900009
+ER  -
+
+TY  - CPAPER
+AU  - Dhingra, S
+AU  - Savithri, G
+AU  - Madan, M
+AU  - Manjula, R
+A1  - IEEE
+TI  - Selection of Prioritization Technique for Software Requirement using Fuzzy Logic and Decision Tree
+T2  - PROCEEDINGS OF 2016 ONLINE INTERNATIONAL CONFERENCE ON GREEN ENGINEERING AND TECHNOLOGIES (IC-GET)
+CP  - Online International Conference on Green Engineering and Technologies (IC-GET)
+AB  - Requirement prioritization for software products is one of the most important activities in software development. Prioritization is a critical step towards making great choices with respect to product planning for single and multiple releases. There are numerous requirement prioritization techniques and selecting the most appropriate one is a challenging task. In this paper a framework for selection of prioritization technique using fuzzy based rule engine is discussed. Here, the user inputs the characteristic value of the prioritized factor as input and on the basis of the fuzzy rules formed; most appropriate prioritization technique is predicted. Various prioritization techniques like AGORA, AHP, Win-Win etc. are considered against factors like consistency, priority etc. and the best approach is anticipated. Later the results are validated using Decision Tree approach. The developed framework could be beneficial to requirements engineer during requirement analysis phase.
+SN  - 978-1-5090-4556-3
+PY  - 2016
+AN  - WOS:000405375600212
+ER  -
+
+TY  - CPAPER
+AU  - Vassilis, CG
+AU  - Nikolaos, K
+AU  - Dimitrios, T
+AU  - Le Hoang, S
+A1  - ACM
+TI  - A Novel Requirements Prioritization Approach based on 360 Degree Feedback and Group Recommendation
+T2  - 5TH INTERNATIONAL CONFERENCE ON ALGORITHMS, COMPUTING AND SYSTEMS, ICACS 2021
+CP  - 5th International Conference on Algorithms, Computing and Systems (ICACS)
+AB  - Requirements' prioritization (RP) is an important activity in software development and a crucial step towards making proper decisions for the software release planning. RP is performed by various categories of stakeholders, such as end-users, customers, developers, designers, managers etc. Numerous different techniques exist to prioritize requirements but a set of problems is present in almost every case: (i) hesitation or even lack of knowledge and inability of some stakeholders to evaluate the priorities of some candidate requirements, and (ii) difficulties for stakeholders in reaching consensus on the final RP. The aim of this paper is to present a novel RP approach that addresses these problems and supports the justification of stakeholders' decisions. We categorize stakeholders in distinct sets according to their role in the software project and we ask them to follow a 360-Degree Feedback (360DF) assessment for calculating stakeholders' weights. The RP approach considers as prioritization criteria the satisfaction/dissatisfaction of stakeholders from offering/not offering software requirements as part of next software release and utilizes techniques from Intuitionistic Fuzzy Sets (IFSs) to represent and handle the stakeholders' hesitation/uncertainty. The RP approach also takes advantage from Recommender Systems (RS) to support stakeholders during the evaluation procedure and to assist them to reach consensus for the final prioritization list.
+SN  - 978-1-4503-8508-4
+PY  - 2021
+SP  - 48
+EP  - 54
+DO  - 10.1145/3490700.3490709
+AN  - WOS:001074614600009
+ER  -
+
+TY  - JOUR
+AU  - Limaylla-Lunarejo, MI
+AU  - Condori-Fernandez, N
+AU  - Luaces, MR
+TI  - Systematic Mapping of AI-Based Approaches for Requirements Prioritization
+T2  - IET SOFTWARE
+AB  - Context and Motivation: Requirements prioritization (RP) is a main concern of requirements engineering (RE). Traditional prioritization techniques, while effective, often involve manual effort and are time-consuming. In recent years, thanks to the advances in AI-based techniques and algorithms, several promising alternatives have emerged to optimize this process.Question: The main goal of this work is to review the current state of requirement prioritization, focusing on AI-based techniques and a classification scheme to provide a comprehensive overview. Additionally, we examine the criteria utilized by these AI-based techniques, as well as the datasets and evaluation metrics employed. For this purpose, we conducted a systematic mapping study (SMS) of studies published between 2011 and 2023.Results: Our analysis reveals a diverse range of AI-based techniques in use, with fuzzy logic being the most commonly applied. Moreover, most studies continue to depend on stakeholder input as a key criterion, limiting the potential for full automation of the prioritization process. Finally, there appears to be no standardized evaluation metric or dataset across the reviewed papers, focusing on the need for standardized approaches across studies.Contribution: This work provides a systematic categorization of current AI-based techniques used for automating RP. Additionally, it updates and expands existing reviews, offering a valuable resource for practitioners and nonspecialists.
+SN  - 1751-8806
+SN  - 1751-8814
+PY  - 2025
+VL  - 2025
+IS  - 1
+C7  - 8953863
+DO  - 10.1049/sfw2/8953863
+AN  - WOS:001581803800001
+ER  -
+
+TY  - JOUR
+AU  - Butt, SA
+AU  - Naz, S
+AU  - Hassan, MMU
+AU  - Ahmad, S
+AU  - Diaz-Martinez, J
+AU  - De-La-Hoz-Franco, E
+TI  - Software requirements prioritization: IDOCRIW and QUALIFLEX approach
+T2  - RESULTS IN ENGINEERING
+AB  - Prioritizing software requirements directly influence the quality of software projects. Developers face the challenges when working on prioritizing software requirements. In modern age agile methodology widely adopted due to its distinctive nature i.e. its nature is iterative and focusing on quality of software. The selection of software requirement is multi-criteria decision-making problem because there are different ways in market to perform this task and it depends on different competing attributes. Decision makers use the linguistic terms to show their uncertainty and subjective judgments. Although many software prioritization methods are still present but these method face challenges to incorporate the human uncertainty. To address these challenges, this study proposes a novel decision-making framework that integrates the Probabilistic Uncertain Linguistic q-Rung Orthopair Fuzzy Set to model expert uncertainty. The framework combines the Integrated Determination of Objective Criteria Weights method with the Qualitative Flexible Multiple Criteria method to enhance prioritization accuracy. Criteria weights are computed using the Probabilistic Uncertain Linguistic q-Rung Orthopair Fuzzy-Integrated Determination of Objective Criteria Weights method, and requirement selection is performed through the Probabilistic Uncertain Linguistic q-Rung Orthopair Fuzzy-Qualitative Flexible Multiple Criteria model. Four functional requirements-login credentials, parent connectivity, scheduling accuracy, and systematic evaluation-and four non-functional requirements-security, performance, usability, and reliability-were evaluated. The proposed method achieved the highest performance score of 0.4806 for alternative Upsilon 1, outperforming Probabilistic Uncertain Linguistic-Technique for Order Preference by Similarity to Ideal Solution and Probabilistic Uncertain Linguistic-Multi-Attributive Border Approximation Area Comparison by 321.6% and 232.0%, respectively. It also showed comparable results to Probabilistic Uncertain Linguistic-VIseKriterijumska Optimizacija I Kompromisno Resenje (9.0% difference) and was 23.3% lower than Probabilistic Uncertain Linguistic-Evaluation Based on Distance from Average Solution. Sensitivity and comparative analysis confirm that the proposed Probabilistic Uncertain Linguistic q-Rung Orthopair Fuzzy-Qualitative Flexible Multiple Criteria model provides robust, consistent, and reliable decision outcomes for software requirement selection.
+SN  - 2590-1230
+DA  - DEC
+PY  - 2025
+VL  - 28
+C7  - 107949
+DO  - 10.1016/j.rineng.2025.107949
+C6  - NOV 2025
+AN  - WOS:001618865000006
+ER  -
+
+TY  - CPAPER
+AU  - Shafiq, S
+AU  - Mashkoor, A
+AU  - Mayr-Dorn, C
+AU  - Egyed, A
+ED  - Baldassarre, MT
+ED  - Scanniello, G
+ED  - Skavhaug, A
+TI  - NLP4IP: Natural Language Processing-based Recommendation Approach for Issues Prioritization
+T2  - 2021 47TH EUROMICRO CONFERENCE ON SOFTWARE ENGINEERING AND ADVANCED APPLICATIONS (SEAA 2021)
+CP  - EUROMICRO Joint Conference of 47th Software Engineering and Advanced Applications Conference (SEAA) and 24th Digital Systems Design (DSD)
+AB  - This paper proposes a recommendation approach for issues (e.g., a story, a bug, or a task) prioritization based on natural language processing, called NLP4IP. The proposed semi-automatic approach takes into account the priority and story points attributes of existing issues defined by the project stakeholders and devises a recommendation model capable of dynamically predicting the rank of newly added or modified issues. NLP4IP was evaluated on 19 projects from 6 repositories employing the JIRA issue tracking software with a total of 29,698 issues. A comprehensive benchmark study was also conducted to compare the performance of various machine learning models. The results of the study showed an average top @3 accuracy of 81% and a mean squared error of 2.2 when evaluated on the validation set. The applicability of the proposed approach is demonstrated in the form of a JIRA plug-in illustrating predictions made by the newly developed machine learning model. The dataset has also been made publicly available in order to support other researchers working in this domain.
+SN  - 978-1-6654-2705-0
+PY  - 2021
+SP  - 99
+EP  - 108
+DO  - 10.1109/SEAA53835.2021.00022
+AN  - WOS:000766051900014
+ER  -
+
+TY  - JOUR
+AU  - Svensson, RB
+AU  - Torkar, R
+TI  - Not all requirements prioritization criteria are equal at all times: A quantitative analysis
+T2  - JOURNAL OF SYSTEMS AND SOFTWARE
+AB  - Requirement prioritization is recognized as an important decision-making activity in requirements engineering . Requirement prioritization is applied to determine which requirements should be implemented and released. In order to prioritize requirements, there are several approaches/techniques/tools that use different requirements prioritization criteria, which are often identified by gut feeling instead of an in-depth analysis of which criteria are most important to use. Therefore, in this study we investigate which requirements prioritization criteria are most important to use in industry when determining which requirements are implemented and released, and if the importance of the criteria change depending on how far a requirement has reached in the development process. We conducted a quantitative study where quantitative data was collected through a case study of one completed project from one software developing company by extracting 32,139 requirements prioritization decisions based on eight requirements prioritization criteria for 11,110 requirements. The results show that not all requirements prioritization criteria are equally important, and this change depending on how far a requirement has reached in the development process. For example, for requirements prioritization decisions before iteration/sprint planning, having high Business value had an impact on the decisions, but after iteration/sprint planning, having high Business value had no impact.
+SN  - 0164-1212
+SN  - 1873-1228
+DA  - MAR
+PY  - 2024
+VL  - 209
+C7  - 111909
+DO  - 10.1016/j.jss.2023.111909
+C6  - NOV 2023
+AN  - WOS:001128578000001
+ER  -
+
+TY  - CPAPER
+AU  - Sadiq, M
+AU  - Hassan, T
+AU  - Nazneen, S
+A1  - IEEE
+TI  - AHP_GORE_PSR: Applying Analytic Hierarchy Process in Goal Oriented Requirements Elicitation Method for the Prioritization of Software Requirements
+T2  - 2017 3RD IEEE INTERNATIONAL CONFERENCE ON COMPUTATIONAL INTELLIGENCE & COMMUNICATION TECHNOLOGY (CICT)
+CP  - 3rd IEEE International Conference on Computational Intelligence and Communication Technology (CICT)
+AB  - Goal Oriented Requirements Engineering (GORE) is concerned with the identification of goals of the software according to the need of the stakeholders. In GORE, goals are the need of the stakeholders. These goals are refined and decomposed into sub-goals until the responsibility of the last goals are assigned to some agent or some software system. In literature different methods have been developed based on GORE concepts for the identification of software goals or software requirements like fuzzy attributed goal oriented software requirements analysis (FAGOSRA) method, knowledge acquisition for automated specifications (KAOS), i* framework, attributed goal oriented requirements analysis (AGORA) method, etc. In AGORA, decision makers use subjective values during the selection and the prioritization of software requirements. AGORA method can be extended by computing the objective values. These objective values can be obtained by using analytic hierarchy process (AHP). In AGORA, there is no support to check whether the values provided by the decision makers are consistent or not. Therefore, in order to address this issue we proposed a method for the prioritization of software requirements by applying the AHP in goal oriented requirements elicitation method. Finally, we consider an example to explain the proposed method.
+SN  - 978-1-5090-6218-8
+PY  - 2017
+AN  - WOS:000426911100103
+ER  -
+
+TY  - JOUR
+AU  - Achimugu, P
+AU  - Selamat, A
+AU  - Ibrahim, R
+TI  - USING THE FUZZY MULTI-CRITERIA DECISION MAKING APPROACH FOR SOFTWARE REQUIREMENTS PRIORITIZATION
+T2  - JURNAL TEKNOLOGI
+AB  - To avoid breach of agreement or contract in software development projects, stakeholders converge to prioritize specified requirements. This is due to the fact that, not all the specified requirements can be implemented in a single release. Therefore, prioritization is the act of rating requirements according to their relative importance by project stakeholders in order to plan for software release phases. The problem of existing prioritization techniques includes computational complexities, ranking inaccuracy and large disparities between final ranks among others. Consequently, this paper presents an improved approach for prioritizing requirements for software projects requirements with stakeholders based on the limitations of existing prioritization techniques using fuzzy multicriteria decision-making (FMCDM) approach.
+SN  - 0127-9696
+SN  - 2180-3722
+PY  - 2015
+VL  - 77
+IS  - 13
+SP  - 21
+EP  - 28
+AN  - WOS:000218620600003
+ER  -
+
+TY  - CPAPER
+AU  - Izhar, R
+AU  - Cosh, K
+AU  - Bhatti, SN
+A1  - MK001
+TI  - Enhancing Agile Software Development: A Novel Approach to Automated Requirements Prioritization
+T2  - 2024 21ST INTERNATIONAL JOINT CONFERENCE ON COMPUTER SCIENCE AND SOFTWARE ENGINEERING, JCSSE 2024
+CP  - 21st International Joint Conference on Computer Science and Software Engineering (JCSSE)
+AB  - In Agile Software Development (ASD), accurately comprehending and prioritizing project requirements is crucial for aligning project results with stakeholder expectations and achieving success. The "Rule-Based Automated Requirements Prioritization" (RAR-P) paradigm is novel in using Natural Language Processing (NLP) and Machine Learning (ML) to improve requirements prioritization (RP). The RAR-P model uses advanced text preprocessing, tokenization, TF-IDF vectorization, cosine similarity measures, log likelihood calculations, and K-Means clustering to systematically analyze and priorities user requirements based on their semantic importance. This innovative approach surpasses the constraints of conventional prioritization methods by automating the decision-making process, guaranteeing a more profound and impartial alignment of project outcomes with the subtle requirements of stakeholders. This article explores the creation and use of the RAR-P model, demonstrating its ability to greatly improve the efficiency and efficacy of requirement prioritization in ASD. The RAR-P model has been identified as a crucial tool for transforming software development projects, offering the potential for improved success rates and more efficient resource allocation in project management. This study introduces an innovative solution to a persistent problem and also creates opportunities for future developments in agile project management approaches.
+SN  - 2372-1642
+SN  - 979-8-3503-8176-4
+SN  - 979-8-3503-8177-1
+PY  - 2024
+SP  - 286
+EP  - 293
+DO  - 10.1109/JCSSE61278.2024.10613648
+AN  - WOS:001291298900044
+ER  -
+
+TY  - JOUR
+AU  - Gerogiannis, VC
+AU  - Tzimos, D
+AU  - Kakarontzas, G
+AU  - Tsoni, E
+AU  - Iatrellis, O
+AU  - Son, L
+AU  - Kanavos, A
+TI  - An Approach Based on Intuitionistic Fuzzy Sets for Considering Stakeholders' Satisfaction, Dissatisfaction, and Hesitation in Software Features Prioritization
+T2  - MATHEMATICS
+AB  - This paper introduces a semi-automated approach for the prioritization of software features in medium- to large-sized software projects, considering stakeholders' satisfaction and dissatisfaction as key criteria for the incorporation of candidate features. Our research acknowledges an inherent asymmetry in stakeholders' evaluations, between the satisfaction from offering certain features and the dissatisfaction from not offering the same features. Even with systematic, ordinal scale-based prioritization techniques, involved stakeholders may exhibit hesitation and uncertainty in their assessments. Our approach aims to address these challenges by employing the Binary Search Tree prioritization method and leveraging the mathematical framework of Intuitionistic Fuzzy Sets to quantify the uncertainty of stakeholders when expressing assessments on the value of software features. Stakeholders' rankings, considering satisfaction and dissatisfaction as features prioritization criteria, are mapped into Intuitionistic Fuzzy Numbers, and objective weights are automatically computed. Rankings associated with less hesitation are considered more valuable to determine the final features' priorities than those rankings with more hesitation, reflecting lower indeterminacy or lack of knowledge from stakeholders. We validate our proposed approach with a case study, illustrating its application, and conduct a comparative analysis with existing software requirements prioritization methods.
+SN  - 2227-7390
+DA  - MAR
+PY  - 2024
+VL  - 12
+IS  - 5
+C7  - 680
+DO  - 10.3390/math12050680
+AN  - WOS:001180997600001
+ER  -
+
+TY  - JOUR
+AU  - Ali, M
+AU  - Uddin, MS
+AU  - Uddin, N
+AU  - Hasan, MM
+TI  - Impact of security assessment for more secure software - a tactics and multi-dimensional perspective
+T2  - INFORMATION SECURITY JOURNAL
+AB  - Security assessment activities in the software development life cycle (SDLC) are often carried out in a fragmented manner, where requirements prioritization, threat identification, and risk scoring are treated as separate steps and provide limited traceability to actionable mitigation. This paper proposes an integrated SDLC-oriented security assessment framework that unifies security requirements prioritization, structured threat modeling, quantitative risk scoring, and pattern-guided mitigation within a single workflow. The framework prioritizes security requirements using SQUARE/CLASP, identifies threats using STRIDE, and prioritizes risks using DREAD. High-priority threats are then mapped to a mitigation workflow guided by security patterns (Detect-Block-Respond-Recover), supporting iterative reassessment across development stages. The framework is evaluated using STRIDE/DREAD-based threat simulations across six STRIDE threat categories and quantified using the proposed improvement metric. The results indicate an average increase of 27-35% in overall security effectiveness and a consistent shift of high-severity risks toward medium/low levels across the evaluated cases. Overall, the proposed workflow provides a practical and repeatable approach for integrating requirements, threat modeling, and mitigation decision-making across the SDLC.
+SN  - 1939-3555
+SN  - 1939-3547
+DA  - NOV 2
+PY  - 2026
+VL  - 35
+IS  - 6
+SP  - 992
+EP  - 1006
+DO  - 10.1080/19393555.2026.2667311
+C6  - MAY 2026
+AN  - WOS:001757610000001
+ER  -
+
+TY  - JOUR
+AU  - Misaghian, N
+AU  - Motameni, H
+AU  - Rabbani, M
+TI  - Prioritizing interdependent software requirements using tensor and fuzzy graphs
+T2  - TURKISH JOURNAL OF ELECTRICAL ENGINEERING AND COMPUTER SCIENCES
+AB  - Owing to the special stance of prioritizing tasks in requirements engineering processes, and as the requirements are not independent in nature, considering their dependencies is essential during the prioritizing process. Although different classifications of dependency types among requirements exist, only a few approaches in the prioritization process consider such valuable data (dependency among requirements). To achieve a practical prioritization, this study proposes a method based on the effects of the requirement dependencies (increase/decrease cost of) on the value of prioritization provided by the tensor concept. Since the strengths of dependencies are also influential factors in the act of prioritization, the algebraic structure of fuzzy graphs is used to model the requirement dependencies and their strengths. Moreover, a weighted page rank algorithm based on the fuzzy concept is provided to determine the final dependency strength of the dependent requirements of the fuzzy graph. To evaluate the proposed approach, a controlled experiment is also conducted. The proposed approach is compared with an analytic hierarchy process-based approach, TOPSIS, and EVOLVE in the experiment. The results analysis demonstrates that our approach is less time-consuming, much easier to use, and highly accurate.
+SN  - 1300-0632
+SN  - 1303-6203
+PY  - 2019
+VL  - 27
+IS  - 4
+SP  - 2697
+EP  - 2717
+DO  - 10.3906/elk-1806-179
+AN  - WOS:000482742800024
+ER  -
+
+TY  - JOUR
+AU  - Amelia, T
+AU  - Mohamed, R
+TI  - Reprocolla: Requirements Prioritisation Model with Collaboration Perspectives Based on Cost-Value Approach
+T2  - JOURNAL OF INFORMATION AND COMMUNICATION TECHNOLOGY-MALAYSIA
+AB  - The process of ranking requirements in software development is made up of various criteria and numerous stakeholders, which are properly selected for the effective prioritisation of software requirements. These requirements have encountered several challenges, including lack of scalability, complexity of pairwise comparisons and biases due to the cognitive load on stakeholders. Therefore, this research aimed to investigate and find solutions to improve the software prioritisation process using the Reprocolla model. The model was built by weighing the criteria in terms of benefits, opportunities, costs, and risks (BOCR) classification, which were then calculated using the fuzzy analytic hierarchy process (FAHP) method. Furthermore, the selection of alternatives was computed using the fuzzy technique for order preference using the similarity to an ideal solution (FTOPSIS) method. The success of Reprocolla was evaluated using seven datasets based on real projects and compared with the two existing methods for prioritising requirements, FAHP and FTOPSIS. The experiment results used inferential and descriptive statistics approaches with three indicators: accuracy, time consumption, and ease of use. Based on the three indicators mentioned above, the inferential statistics showed no significant difference between the perspectives of clients and developers. Whereas, descriptive statistics found that Reprocolla is more accurate, consumes less time, and has the highest ease of use percentage. The result showed that as stakeholders' satisfaction level increases, the software development process becomes more accurate, thereby leading to a decrease in time consumption and a rise in ease of usage. The result also showed that the development of the Reprocolla tool, a collaboration between humans and machines, enhanced the effectiveness of the requirements prioritisation process.
+SN  - 1675-414X
+SN  - 2180-3862
+DA  - APR
+PY  - 2024
+VL  - 23
+IS  - 2
+SP  - 211
+EP  - 252
+AN  - WOS:001233145000001
+ER  -
+
+TY  - CPAPER
+AU  - Rafiq, U
+AU  - Amundsen, T
+AU  - Pattyn, F
+AU  - Wang, XF
+AU  - Stöckmann, C
+ED  - Herzwurm, G
+ED  - Petrik, D
+ED  - Strobel, G
+ED  - Kude, T
+ED  - Block, L
+TI  - An AI-Driven Decision Support System for Product Feature Prioritization in Software Startups
+T2  - SOFTWARE BUSINESS, ICSOB 2025
+CP  - 16th International Conference on Software Business-ICSOB-Annual
+AB  - Product feature prioritization is widely recognized as a critical challenge for software startups. Fast-paced environments, extreme uncertainty, and limited resources often force these companies to make trade-offs between competing ideas. Our study investigates the potential of an AI-based decision support system for feature prioritization in the context of startups. We used a design science research methodology to design, develop, and evaluate a proof of concept (PoC) artifact for AI based product feature prioritization. The artifact uses AI to make decisions regarding product features using criteria such as return on investment, confidence, and time-to-value. We demonstrated and evaluated this PoC artifact using semi-structured interviews with seven software entrepreneurs. We analyzed the evaluation data using thematic analysis. The evaluation results indicate that startups perceive the potential to use AI to support the prioritization process. However, adoption depends on improving transparency, explainability, interoperability, and usability in these tools. The study contributes to the literature by providing early insights into how AI-based tools for product feature prioritization are perceived by startups.
+SN  - 1865-1348
+SN  - 1865-1356
+SN  - 978-3-032-14518-5
+SN  - 978-3-032-14517-8
+PY  - 2026
+VL  - 574
+SP  - 325
+EP  - 333
+DO  - 10.1007/978-3-032-14518-5_25
+AN  - WOS:001755778000025
+ER  -
+
+TY  - JOUR
+AU  - Shim, W
+AU  - Lee, SW
+TI  - Addressing Recurring Gaps in Agile Requirements Engineering: A Scrum-Embedded Framework for Early Redirection and Inspectable Decision Traces
+T2  - IEEE ACCESS
+AB  - Agile Requirements Engineering (Agile RE) leaves teams vulnerable to backlog items that are thinly framed, weakly evidenced, and poorly traceable, increasing the risk of building the wrong thing in routine Scrum work. This paper evaluates a Scrum-embedded framework that combines learning-centric framing, uncertainty-aware routing, explicit review dispositions, and inspectable decision traces. Its core is a Value of Uncertainty and Learning (VOUL)-guided protocol for redirecting uncertainty-rich items before the operational sprint-closure boundary and preserving rationale across sprints. The framework inserts lightweight fields and activities into backlog refinement, Sprint Planning, Sprint work, Sprint Review, and Sprint Retrospective without adding a recurring Scrum event. A single-arm field study observed three industrial teams over six two-week sprints, covering 319 unique backlog items and 372 item-by-sprint snapshots. In the primary latest-item view, 70 of 79 unique items with a non-GO outcome (PIVOT or KILL) received that disposition before sprint closure (88.6%). In the corroborating item-by-sprint panel view, 85 of 97 non-GO outcomes (87.6%) were recorded before sprint closure. Of 135 latest-item records judged at planning time as plausible delivery pull-ins under the teams' usual cadence, 47 (34.8%) ended as PIVOT or KILL, including 29 (21.5%) that ended as KILL. All 53 carry-over snapshots retained the linked field set required for field-complete reconstructability. These findings characterize protocol behavior under field conditions rather than causal effects and indicate that lightweight, Scrum-compatible practices can support early redirection and decision-trace continuity.
+SN  - 2169-3536
+PY  - 2026
+VL  - 14
+SP  - 109211
+EP  - 109226
+DO  - 10.1109/ACCESS.2026.3713950
+AN  - WOS:001828102400028
+ER  -
+
+TY  - CPAPER
+AU  - Yin, HS
+AU  - Pfahl, D
+ED  - Wenzheng, L
+ED  - Babu, MSP
+ED  - Xiaohui, L
+TI  - Open Innovation in Software Requirements Engineering: A Mapping Study
+T2  - PROCEEDINGS OF 2017 8TH IEEE INTERNATIONAL CONFERENCE ON SOFTWARE ENGINEERING AND SERVICE SCIENCE (ICSESS 2017)
+CP  - 8th IEEE International Conference on Software Engineering and Service Science (ICSESS)
+AB  - Background: Since 2003, when the concept of open innovation (OI) was introduced, OI has been applied in many industrial fields. Previous research indicates that the use of OI in computer science is less diverse than in other fields. Especially, the role of OI in software requirements engineering (RE) seems to be little explored. Goals: This study aimed to summarize the body of knowledge about the use of OI in the field of RE. More specifically, we analyzed what uses of OI in the context of RE have been reported and how OI has contributed to individual steps of the RE process. Method: We conduct a mapping study on the literature provided in four scientific databases (ISI Web of Science, IEEE Xplore, ACM Digital Library, and Science Direct). Results: We identified 20 relevant papers. We found: 1) 20 primary studies from the period 2003-2016 report on results about applying OI in RE. 2) Half of the studies report on the application of OI on RE as a whole. 3) Only one paper each is related to requirement prioritization and validation. 4) None of the primary studies presents a proprietary tool support for OI in RE. Only one study presents a method for automatic requirements extraction in OSS projects which can be implemented using standard machine learning tools. Conclusions: Acknowledging the lack of published research on the use of OI strategies in specific RE activities, i.e., prioritization and validation, as well as the lack of reported tool support, we see new opportunities for research on automated and thus non intrusive and low-cost methods for applying OI strategies in RE.
+SN  - 2327-0594
+SN  - 978-1-5386-0497-7
+PY  - 2017
+SP  - 5
+EP  - 10
+AN  - WOS:000434977800002
+ER  -
+
+TY  - JOUR
+AU  - Malgaonkar, S
+AU  - Licorish, SA
+AU  - Savarimuthu, BTR
+TI  - Prioritizing user concerns in app reviews-A study of requests for new features, enhancements and bug fixes
+T2  - INFORMATION AND SOFTWARE TECHNOLOGY
+AB  - Context: : App developers spend exhaustive manual efforts towards the identification and prioritization of informative end-user reviews. Informative reviews are those that express end-users' requests for new features, bug fixes and possible enhancements. Problem Statement: While prior studies have proposed approaches to convert app reviews into actionable knowledge, these are limited in utility due to being domain knowledge dependent or manually-based. Objective: : In this study, in order to facilitate app maintenance and evolution cycles, we develop two novel automated prioritization techniques to rank informative reviews, and also compare their performances. Method: : We developed the techniques comprising of entropy, frequency, TF-IDF and sentiment scoring methods using reviews from four popular apps comprising more than 1000 informative reviews in each app. Time and accuracy metrics were then used to measure the performance of our techniques. We performed evaluations where the ranking outcomes generated by our techniques were compared to those provided by regular app users and developers using two rounds of evaluations (internal and external evaluations). Results: : Our results show that the time required for prioritization was in the range of 17-25 s and the accuracy of prioritization was in the range of 73-90%. Conclusion: : These are promising outcomes when compared to prior work, where our outcomes were 4% and 185% better in terms of accuracy and time respectively. Thus, it is anticipated that our proposed techniques could support app developers in identifying and prioritizing informative reviews.
+SN  - 0950-5849
+SN  - 1873-6025
+DA  - APR
+PY  - 2022
+VL  - 144
+C7  - 106798
+DO  - 10.1016/j.infsof.2021.106798
+C6  - DEC 2021
+AN  - WOS:000745098800004
+ER  -
+
+TY  - CPAPER
+AU  - Parsa, F
+AU  - Moghadam, AAA
+AU  - Ashuri, T
+A1  - IEEE
+TI  - From Learning Agents to Agile Software: Reinforcement Learning's Transformative Role in Requirements Engineering
+T2  - SOUTHEASTCON 2024
+CP  - IEEE SoutheastCon Conference on Engineering the Future
+AB  - This paper studies the trans formative role of Reinforcement Learning for Requirements Engineering in the context of software development. The integration of Reinforcement Learning, with its adaptive decision-making capabilities, and Requirements Engineering, focused on systematic requirement analysis, offers a promising interaction to address challenges in dynamic project environments. The paper discusses the potential benefits, including adaptive decision-making, optimization in uncertainty, and intelligent requirement prioritization. However, challenges such as complexity, interpretability, data availability, resource intensiveness, and ethical concerns are identified. The conclusion highlights the trans formative potential of this integration while emphasizing the importance of addressing challenges through interdisciplinary collaboration and responsible adoption in different environments. The paper serves as a broad study of the intersection of Reinforcement Learning and Requirements Engineering, providing insights for practitioners, researchers, and stakeholders in the field of software development.
+SN  - 1091-0050
+SN  - 979-8-3503-1710-7
+SN  - 979-8-3503-1711-4
+PY  - 2024
+SP  - 1627
+EP  - 1631
+DO  - 10.1109/SoutheastCon52093.2024.10500291
+AN  - WOS:001219464000264
+ER  -
+
+TY  - CPAPER
+AU  - Gerogiannis, VC
+AU  - Tsoni, E
+AU  - Born, C
+AU  - Iatrellis, O
+ED  - Martini, A
+ED  - Wimmer, M
+ED  - Skavhaug, A
+TI  - Software Features Prioritization based on Stakeholders' Satisfaction/Dissatisfaction and Hesitation
+T2  - 2020 46TH EUROMICRO CONFERENCE ON SOFTWARE ENGINEERING AND ADVANCED APPLICATIONS (SEAA 2020)
+CP  - 46th Euromicro Conference on Software Engineering and Advanced Applications (SEAA)
+AB  - In this paper we present a practical method that can be applied to support the prioritization of large sets of candidate software features in a requirements prioritization process. We consider as prioritization criteria the satisfaction/dissatisfaction of users from offering/not offering software features as part of an upcoming software release. There is often an asymmetry between users' satisfaction and dissatisfaction when these two factors are considered as prioritization criteria of features: some features may generate satisfaction to users, if included in the next software release, but do not create the same value of dissatisfaction, if they are not included, and vice versa. This asymmetry may introduce additional hesitation and uncertainty to stakeholders when they adopt satisfaction/dissatisfaction as prioritization criteria. The suggested method initially requires from stakeholders to systematically rank all candidate features based on satisfaction and dissatisfaction criteria. Then, the method is used to quantify the hesitation of stakeholders that is inherent in each features ranking. The final features' priorities are computed by calculating objective weights for all stakeholders' rankings. The method assumes the larger the hesitation (lack of knowledge and indeterminacy) associated with each stakeholder ranking, the smaller will be the weight of that ranking in the calculation of the final features' priorities.
+SN  - 1089-6503
+SN  - 978-1-7281-9532-2
+PY  - 2020
+SP  - 265
+EP  - 271
+DO  - 10.1109/SEAA51224.2020.00052
+AN  - WOS:000702094100041
+ER  -
+
+TY  - CPAPER
+AU  - Hayes, JH
+AU  - Payne, J
+AU  - Leppelmeier, M
+A1  - IEEE
+TI  - Toward Improved Artificial Intelligence in Requirements Engineering: Metadata for Tracing Datasets
+T2  - 2019 IEEE 27TH INTERNATIONAL REQUIREMENTS ENGINEERING CONFERENCE WORKSHOPS (REW 2019)
+CP  - IEEE 27th International Requirements Engineering Conference (REW)
+AB  - Data is the driver of artificial intelligence in requirements engineering. While some applications may lend themselves to training sets that are easily accessible (such as sentiment detection, feature request classification, requirements prioritization), other tasks face data challenges. Tracing and domain model building are examples of applications where data is not easily found or in the proper format or with the necessary metadata to support deep learning, machine learning, or other artificial intelligence techniques. This paper surveys datasets available from sources such as the Center of Excellence for Sofrivare and Systems Traceability and provides valuable metadata that can be used by researchers or practitioners when deciding what datasets to use, what aspects of datasets to use, what features to use in deep learning, and more.
+SN  - 978-1-7281-5165-6
+PY  - 2019
+SP  - 256
+EP  - 262
+DO  - 10.1109/REW.2019.00052
+AN  - WOS:000527371700046
+ER  -
+
+TY  - JOUR
+AU  - Alhumam, A
+TI  - Leveraging explainable AI for requirements prioritization in agile software development
+T2  - ARRAY
+AB  - Prioritizing functional and non-functional requirements (FNFRs) remains as a critical challenge in the agile software development process due to evolving stakeholder requirements, and constrained development resources. The current study proposes an explainable artificial intelligence (XAI) driven framework for FNFR prioritization by modeling software requirements as features and estimating their relative significance in the software by using ANOVA and LASSO regression. SHapley Additive exPlanations (SHAP) are employed to interpret the feature contributions and reveal interdependencies among the requirements, ensuring transparency in prioritization process. The framework is evaluated using a Customer Relationship Management (CRM) case study comprising 36 tailored requirements, with priority scores derived from cost, technical feasibility, and stakeholder importance. Experimental results based on statistical metrics, including the mean, standard deviation, and rank correlation, indicate that LASSO-based prioritization produces more stable and consistent rankings than ANOVA while assigning comparatively higher importance to non-functional requirements. The proposed approach enhances interpretability, robustness, and decision support for requirement engineering in agile software development.
+SN  - 2590-0056
+DA  - SEP
+PY  - 2026
+VL  - 31
+C7  - 101027
+DO  - 10.1016/j.array.2026.101027
+C6  - JUN 2026
+AN  - WOS:001809081500001
+ER  -
+
+TY  - CPAPER
+AU  - Jawale, BB
+AU  - Patnaik, GK
+AU  - Bhole, AT
+ED  - Sai, YP
+ED  - Garg, D
+TI  - Requirement Prioritization using Adaptive Fuzzy Hierarchical Cumulative Voting
+T2  - 2017 7TH IEEE INTERNATIONAL ADVANCE COMPUTING CONFERENCE (IACC)
+CP  - 7th IEEE International Advance Computing Conference (IACC)
+AB  - Requirement prioritization is very useful for making decisions about product plan but most of the time it is ignored. In many cases it seems that the product hardly attains its principal objectives due to improper prioritization. Increased emphasis on requirement prioritization and highly dynamic requirements makes management of composite services time consuming and difficult task. When software project has rigid timelines, limited resources, but high client expectations, an instantaneous deployment of most vital and critical features becomes mandatory. The problem can be solved by prioritizing the requirements. Over the past years, various techniques for requirement prioritization are presented by a variety of researchers in software engineering domain. The proposed Adaptive Fuzzy Hierarchical Cumulative Voting (AFHCV) uses adaptive mechanism with existing Fuzzy Hierarchical Cumulative Voting (FHCV) technique, in order to increase the coverage of events that can occur at runtime. The adaptive mechanism includes Addition of new requirement set, Analysis and Reallocation of requirements, Assignment and Alteration of priorities and Re-prioritization. The re-prioritization is used to improve the results of proposed AFHCV. The proposed system compares the results of proposed AFHCV technique to the existing FHCV technique and the comparison shows the proposed AFHCV yields better results than FHCV.
+SN  - 2164-8263
+SN  - 978-1-5090-1560-3
+PY  - 2017
+SP  - 95
+EP  - 102
+DO  - 10.1109/IACC.2017.26
+AN  - WOS:000426901900017
+ER  -
+
+TY  - CPAPER
+AU  - Abbasi, MA
+AU  - Ihantola, P
+AU  - Mikkonen, T
+AU  - Mäkitalo, N
+ED  - Taibi, D
+ED  - Smite, D
+TI  - Reconsidering Requirements Engineering: Human-AI Collaboration in AI-Native Software Development
+T2  - SOFTWARE ENGINEERING AND ADVANCED APPLICATIONS, SEAA 2025, PT I
+CP  - 51st Euromicro Conference on Software Engineering and Advanced Applications-SEAA
+AB  - Requirement Engineering (RE) is the foundation of successful software development. In RE, the goal is to ensure that implemented systems satisfy stakeholder needs through rigorous requirements elicitation, validation, and evaluation processes. Despite its critical role, RE continues to face persistent challenges, such as ambiguity, conflicting stakeholder needs, and the complexity of managing evolving requirements. A common view is that Artificial Intelligence (AI) has the potential to streamline the RE process, resulting in improved efficiency, accuracy, and management actions. However, using AI also introduces new concerns, such as ethical issues, biases, and lack of transparency. This paper explores how AI can enhance traditional RE practices by automating labor-intensive tasks, supporting requirement prioritization, and facilitating collaboration between stakeholders and AI systems. The paper also describes the opportunities and challenges that AI brings to RE. In particular, the vision calls for ethical practices in AI, along with a much-enhanced collaboration between academia and industry professionals. The focus should be on creating not only powerful but also trustworthy and practical AI solutions ready to adapt to the fast-paced world of software development.
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-032-04190-6
+SN  - 978-3-032-04189-0
+PY  - 2026
+VL  - 16081
+SP  - 164
+EP  - 180
+DO  - 10.1007/978-3-032-04190-6_11
+AN  - WOS:001677311700011
+ER  -
+
+TY  - CPAPER
+AU  - Onar, SC
+AU  - Oztaysi, B
+AU  - Kahraman, C
+ED  - Kacprzyk, J
+ED  - Szmidt, E
+ED  - Zadrozny, S
+ED  - Atanassov, KT
+ED  - Krawczak, M
+TI  - Hesitant Fuzzy Evaluation of System Requirements in Job Matching Platform Design
+T2  - ADVANCES IN FUZZY LOGIC AND TECHNOLOGY 2017, VOL 3
+CP  - 10th Conference of the European-Society-for-Fuzzy-Logic-and-Technology (EUSFLAT) / 16th International Workshop on Intuitionistic Fuzzy Sets and Generalized Nets (IWIFSGN)
+AB  - System requirements are vital for software development. Defining the appropriate requirements and their importance levels and taking the necessary actions to fulfill the most crucial ones are the keys to a successful software program. However, prioritization of the requirements is a complex problem that involves fuzziness and ambiguities. In this study, we propose a multi-criteria decision-making approach based on HFLTS (Hesitant Fuzzy Linguistic Term Sets) to evaluate the system requirements. The proposed method is applied to G@together project that focuses on developing an electronic job-matching platform for disadvantaged people.
+SN  - 2194-5357
+SN  - 2194-5365
+SN  - 978-3-319-66827-7
+SN  - 978-3-319-66826-0
+PY  - 2018
+VL  - 643
+SP  - 48
+EP  - 55
+DO  - 10.1007/978-3-319-66827-7_5
+AN  - WOS:000431389900005
+ER  -
+
+TY  - JOUR
+AU  - Misaghian, N
+AU  - Motameni, H
+TI  - An approach for requirements prioritization based on tensor decomposition
+T2  - REQUIREMENTS ENGINEERING
+AB  - A potential mathematical framework for machine learning is multi-linear algebra of the higher-order tensor that can reveal the relationships among multiple factors underlying the observations. Prioritizing the requirements of a project facilitates the process of requirements engineering and involves multifactors. Due to existing time constraints and budget related to projects, by prioritizing the requirements in an appropriate order we can select and apply them more accurately and this causes to increase the quality of software and customers' satisfaction. In order to prioritize the requirements, there are many approaches that consider different parameters and different view point in their prioritization process. But as far as we know none of them considers the simultaneous effect among entities, namely functional requirements, non-functional requirements and stakeholders in their prioritization process. In this paper, we decided to consider the simultaneous effect among functional, non-functional requirements and stakeholders that have different preferences on requirements by modeling a three-order tensor. Then by applying multi-way analysis, we will obtain appropriate ordered lists of requirements. To evaluate our approach, a controlled experiment has been provided that compares the proposed approach with the state-of-the-art-based approach, analytic hierarchy process (AHP). The results show that our proposed approach outperforms AHP in terms of actual time consumption and ease of use while preserving the quality of the results obtained by our proposed approach.
+SN  - 0947-3602
+SN  - 1432-010X
+DA  - JUN
+PY  - 2018
+VL  - 23
+IS  - 2
+SP  - 169
+EP  - 188
+DO  - 10.1007/s00766-016-0262-6
+AN  - WOS:000432808100001
+ER  -
+
+TY  - JOUR
+AU  - Mougouei, D
+AU  - Powers, DMW
+TI  - Dependency-aware software release planning through mining user preferences
+T2  - SOFT COMPUTING
+AB  - Software vendors aim to find, for a release of the software, an optimal subset of features that gives the highest value while respecting the resource limitations. The value of a feature subset, however, is determined by the values of the individual features within that subset-which are specified by the preferences of users. But user preferences for some features may change in the presence or absence of others. As such, the values of certain software features may be influenced, either positively or negatively, by other features. Such influences are widely recognized and referred to in the literature asvalue-related dependenciesamong software features. Value-related dependencies impact the overall value of a software product and, therefore, need to be considered in software release planning. To achieve this, we have proposed identifying value-related dependencies by mining user preferences for software features. We integrate these dependencies into an integer programming model, that finds an optimal subset of the features for a release of a software product. We have demonstrated the practicality of our proposed approach by studying a real-world software project and simulations.
+SN  - 1432-7643
+SN  - 1433-7479
+DA  - AUG
+PY  - 2020
+VL  - 24
+IS  - 15
+SP  - 11673
+EP  - 11693
+DO  - 10.1007/s00500-019-04630-y
+AN  - WOS:000547678300043
+ER  -
+
+TY  - CPAPER
+AU  - Li, N
+AU  - Wang, ZG
+A1  - IEEE
+TI  - Research on Data Fusion Intelligent Decision Models in Software Engineering
+T2  - 2025 IEEE 8TH INTERNATIONAL CONFERENCE ON AUTOMATION, ELECTRONICS AND ELECTRICAL ENGINEERING, AUTEEE
+CP  - 8th International Conference on Automation Electronics and Electrical Engineering-AUTEEE-Annual
+AB  - This study designs a fusion framework adapted to multi-source heterogeneous data and proposes a dynamic weighted data fusion decision algorithm (DW-IAM) based on an improved attention mechanism. This algorithm addresses the static limitations and noise robustness of traditional algorithms through a data quality assessment module (quantifying completeness, relevance, and timeliness), an improved attention weight module (implementing quality-driven dynamic weight allocation), and an adaptive noise filtering module (using a dynamic threshold to eliminate low-quality data). Experiments were conducted using the NASA MDP defect dataset (1089 modules) and the REPOS requirement dataset (238 requirements), comparing the traditional weighted average (WAA), fixed-attention (Fixed-Att), and Bayesian reasoning (Bayes-F) algorithms. Results show that DW-IAM achieves 88.6% accuracy on the full NASA MDP data set, a 6.1 percentage point improvement over Fixed-Att. Its F1 score on the REPOS dataset remains at 76.9% even with 20% noise, and its decision latency is less than 20ms, meeting real-time engineering requirements and forming a practical "data fusion - intelligent decision-making" solution.
+SN  - 979-8-3315-9907-2
+SN  - 979-8-3315-9908-9
+PY  - 2025
+SP  - 1073
+EP  - 1078
+DO  - 10.1109/AUTEEE67053.2025.11322155
+AN  - WOS:001773926200180
+ER  -
+
+TY  - JOUR
+AU  - Ahmed, M
+AU  - Khan, SUR
+AU  - Alam, KA
+TI  - An NLP-based quality attributes extraction and prioritization framework in Agile-driven software development
+T2  - AUTOMATED SOFTWARE ENGINEERING
+AB  - Software quality plays a significant role in ensuring the customer demands and expectations. Generally speaking, Quality of the software is a functional behaviour that heavily depends on the non-functional requirements. However, generally software engineer's pay relatively lesser attention to the non-functional requirements. Moreover, it is of vital importance to have a clear view of software's quality as early as possible, because it can affect the different artefacts of the software at later development stages including implementation, testing, and maintenance. The early-stage conformance of software quality is more important in agile-based software development where the requirements are more volatile than any other development environments. The early knowledge about the software quality can positively impact on the design decisions in agile-based software development context. Motivated by this, we propose a conceptual framework for automatic extraction and prioritization of quality attributes from the user stories in an agile-based development context. The proposed framework contains two main components including QAExtractor and QAPrioritiser. The core of this framework (QAExtractor) is based on natural language processing, which generalise the user stories for a specific quality attribute. In contrast, QAPrioritiser ranks the extracted quality attributes grounded on the frequency, roles impact, and criticality factor value. We validate the effectiveness of the proposed framework using two case studies. The results revealed that the proposed framework outperforms the existing technique in terms of precision, recall, and F measure.
+SN  - 0928-8910
+SN  - 1573-7535
+DA  - MAY
+PY  - 2023
+VL  - 30
+IS  - 1
+DO  - 10.1007/s10515-022-00371-9
+AN  - WOS:000911328100001
+ER  -
+
+TY  - JOUR
+AU  - Albidah, M
+AU  - Abbadeni, N
+AU  - Almutib, K
+TI  - Prioritizing Feature Requests From App Reviews in Agile Mobile Software Development: A Mixed-Methods Empirical Study of Practitioners Perspectives
+T2  - IEEE ACCESS
+AB  - Agile mobile software development increasingly relies on user feedback from app store reviews to inform requirements and feature request prioritization. While prior research has explored requirement elicitation and classification from user reviews, limited empirical evidence exists on how practitioners prioritize feature requests derived from such feedback in real-world agile mobile development contexts. This paper presents a mixed-methods empirical study combining a large-scale survey of 169 practitioners and semi-structured interviews with 12 practitioners to examine current practices, decision criteria, and challenges in prioritizing feature requests from app reviews. The study investigates 1) the factors influencing prioritization decisions, 2) commonly used prioritization strategies, and 3) how different types of feature requests are handled in practice. The results indicate that business value, implementation cost, and technical risk are the most influential prioritization factors, while contextual elements such as app store platform, organizational context, and regulatory constraints further shape decision-making. Ranking-based and classification-based components are frequently used in combination, and enhancement-related feature requests are typically addressed before other types. Although practitioners report interest in automation and machine learning support, concerns related to data quality, contextual interpretation, and trust limit their current adoption. These findings provide empirical insights into how app review feedback is translated into prioritization decisions and offer guidance for designing context-aware prioritization strategies in agile mobile software development.
+SN  - 2169-3536
+PY  - 2026
+VL  - 14
+SP  - 66391
+EP  - 66412
+DO  - 10.1109/ACCESS.2026.3686335
+AN  - WOS:001758089600025
+ER  -
+
+TY  - JOUR
+AU  - Almoqren, N
+AU  - Abdullah-Al-Wadud, M
+AU  - Alrashoud, M
+TI  - KD-BERT: A Knowledge-Driven BERT Framework for Few-Shot Requirement Classification and Kano-Based Prioritization
+T2  - ELECTRONICS
+AB  - Rapid release cycles and user-centric design have transformed requirement engineering into a continuous process within software development. Analyzing user-generated feedback from diverse online platforms is essential for feature prioritization. While frameworks like the Kano model offer a structured approach to understanding user satisfaction, traditional methods based on surveys and interviews are inefficient and not scalable for large datasets. Consequently, there is growing interest in automating this analysis using natural language processing (NLP) models. However, these models typically require large amounts of labeled data, creating the "few-shot problem," particularly in dynamic domains where user needs change and annotated data are limited. To address these challenges, we developed KD-BERT, a knowledge-driven framework that augments a multi-input transformer-based architecture with generative artificial intelligence and ontology-based reasoning. Our model uses semantic metrics to estimate user satisfaction and achievement scores, providing a data-driven method for Kano category prediction and prioritization. The KD-BERT framework was evaluated using mobile banking user reviews, representing a FinTech domain. Its ontology-driven design provides a foundation for adaptation through domain-specific knowledge. KD-BERT showed progressive numerical gains over the baseline: semantic metrics increased Macro-F1 from 0.835 to 0.844, although this difference was not statistically significant, while further enhancements achieved Macro-F1 of 0.954.
+SN  - 2079-9292
+DA  - SEP 16
+PY  - 2026
+VL  - 15
+IS  - 18
+C7  - 4211
+DO  - 10.3390/electronics15184211
+AN  - WOS:001890861000001
+ER  -
+
+TY  - JOUR
+AU  - Morales-Ramirez, I
+AU  - Kifetew, FM
+AU  - Perini, A
+TI  - Speech-acts based analysis for requirements discovery from online discussions
+T2  - INFORMATION SYSTEMS
+CP  - 29th International Conference on Advanced Information Systems Engineering (CAiSE)
+AB  - Online discussions about software applications and services that take place on web-based communication platforms represent an invaluable knowledge source for diverse software engineering tasks, including requirements elicitation. The amount of research work on developing effective tool-supported analysis methods is rapidly increasing, as part of the so called software analytics. Textual messages in App store reviews, tweets, online discussions taking place in mailing lists and user forums, are processed by combining natural language techniques to filter out irrelevant data; text mining and machine learning algorithms to classify messages into different categories, such as bug report and feature request.
+   Our research objective is to exploit a linguistic technique based on speech-acts for the analysis of online discussions with the ultimate goal of discovering requirements-relevant information. In this paper, we present a revised and extended version of the speech-acts based analysis technique, which we previously presented at CAiSE 2017, together with a detailed experimental characterisation of its properties. Datasets used in the experimental evaluation are taken from a widely used open source software project (161120 textual comments), as well as from an industrial project in the home energy management domain. We make them available for experiment replication purposes. On these datasets, our approach is able to successfully classify messages into Feature/Enhancement and Other, with F-measure of 0.81 and 0.84 respectively. We also found evidence that there is an association between types of speech-acts and categories of issues, and that there is correlation between some of the speech acts and issue priority, thus motivating further research on the exploitation of our speech-acts based analysis technique in semi-automated multi-criteria requirements prioritisation. (C) 2018 Elsevier Ltd. All rights reserved.
+SN  - 0306-4379
+SN  - 1873-6076
+DA  - DEC
+PY  - 2019
+VL  - 86
+SP  - 94
+EP  - 112
+DO  - 10.1016/j.is.2018.08.003
+AN  - WOS:000482248800009
+ER  -
+
+TY  - JOUR
+AU  - Sumesh, S
+AU  - Krishna, A
+TI  - Hybrid analytic hierarchy process-based quantitative satisfaction propagation in goal-oriented requirements engineering through sensitivity analysis
+T2  - MULTIAGENT AND GRID SYSTEMS
+AB  - In the early phase of Requirements Engineering (RE), Goal-Oriented Requirements Engineering (GORE) has been found to be a valuable tool. GORE plays a vital role in requirements analysis such as alternative selection decision-making process. This is carried out to determine the practicability and effectiveness of alternative approaches to arriving at quality goals. Most GORE models handle alternative selection based on an extremely coarse-grained qualitative approach, making it impossible to distinguish two alternatives. Many proposals are based on quantitative alternative choices, yet they do not offer a clear decision-making judgement. We propose a fuzzy-based quantitative approach to perform goal analysis using inter-actor dependencies in the i* framework, thereby addressing the ambiguity problems that arise in qualitative analysis. The goal analysis in the i* framework was performed by propagating the impact and weight values throughout the entire hierarchy of an actor. In this article, the Analytic Hierarchy Process (AHP) is adapted with GORE to discuss the evaluation of alternative strategies of the i* goal model of interdependent actors. By using a quantitative requirement prioritisation method such as the AHP, weights of importance are assigned to softgoals to obtain a multi-objective optimised function. The proposed hybrid method measures the degree of contribution of alternatives to the fulfillment of top softgoals. The integration of AHP with goal anlaysis helps to measure alternative options against each other based on the requirements problem. This approach also includes the sensitivity analysis, which helps to check the system behaviour for change in input parameter. Hence, it facilitates decision-making for the benefit of the requirements' analyst. To explain the proposed solution, this paper considers a telemedicine system case study from the existing literature.
+SN  - 1574-1702
+SN  - 1875-9076
+PY  - 2020
+VL  - 16
+IS  - 4
+SP  - 433
+EP  - 462
+DO  - 10.3233/MGS-200339
+AN  - WOS:000606807600005
+ER  -
+
+TY  - JOUR
+AU  - Junaid, W
+AU  - Li, YL
+AU  - Xiao, HB
+AU  - Li, Z
+TI  - Identifying Conflicting Requirements in Problem-Oriented Requirements Engineering: A Case Study Based Approach Using Enhanced Pairwise Comparison Method (E-PCM)
+T2  - SOFTWARE-PRACTICE & EXPERIENCE
+AB  - Purpose In the fields of requirements engineering and problem-oriented requirements analysis, successful conflict identification and resolution are essential to the development and deployment of software systems. The purpose of this paper is to identify conflicting requirements using the Enhanced Pairwise Comparison Method (E-PCM) applied to a real-world mobile phone case study within the Jackson problem frame framework.Method This paper enhances the traditional PCM by incorporating a full Natural Language Processing (NLP) pipeline comprising entity extraction, parsing rules, and conflict identification using the spaCy library. The methodology further introduces a modified contribution table to represent identified conflicts, and employs empirical evaluation with a structured conflict scaling system (0-5) in place of fuzzy logic for attribute weighting.Results The results indicate potential conflicts between requirements, categorized as no, minimal, moderate, substantial, high, and extreme conflict, each assigned a corresponding level from 0 to 5. The E-PCM model achieves a precision of 1.0 (100%) across all nine requirements, with recall ranging from 0.5 to 1.0 and an F1-Score ranging from 0.66 to 1.0. The overall accuracy of E-PCM is 87%, outperforming the cluster-based approach (85.71%). Inter-rater agreement among 78 undergraduate participants was substantial (k = 0.769), and Fisher's Exact Test validated the NLP-based conflict predictions (p <= 0.05 for 13 out of 15 sub-RQs). These findings provide stakeholders with actionable insights to inform decision-making and requirement prioritization.Conclusion This paper addresses a significant gap in requirements engineering by introducing the first NLP-augmented pairwise comparison method natively aligned with the Jackson problem frame. Unlike existing approaches, E-PCM combines entity extraction, semantic parsing rules, and empirical conflict scaling to provide a domain-independent, scalable, and data-driven conflict identification framework acknowledged both in the literature and by practitioners.
+SN  - 0038-0644
+SN  - 1097-024X
+DA  - SEP
+PY  - 2026
+VL  - 56
+IS  - 9
+SP  - 1067
+EP  - 1099
+DO  - 10.1002/spe.70082
+C6  - MAY 2026
+AN  - WOS:001771378100001
+ER  -
+
+TY  - CPAPER
+AU  - Ijaz, KB
+AU  - Inayat, I
+AU  - Bukhsh, FA
+ED  - Staron, M
+ED  - Capilla, R
+ED  - Skavhaug, A
+TI  - Non-functional Requirements Prioritization: A Systematic Literature Review
+T2  - 2019 45TH EUROMICRO CONFERENCE ON SOFTWARE ENGINEERING AND ADVANCED APPLICATIONS (SEAA 2019)
+CP  - 45th Euromicro Conference on Software Engineering and Advanced Applications (SEAA) / 22nd Euromicro Conference on Digital System Design (DSD)
+AB  - Continuous delivery and rapidly changing requirements in agile environments force the developers to put non-functional requirements (NFRs) on halt till maintenance phase. However, neglecting NFRs during prioritization phase may lead to inaccurate estimations for software projects resulting in high maintenance cost and failures. The subjective and uncertain nature of non-functional requirements makes them unfit to be prioritized using conventional prioritization methods. Although the existing literature reports on inadequate consideration given to NFRs prioritization, still no comprehensive systematic effort has been done to report the limitations and evaluation mechanisms of existing NFRs prioritization approaches. Requirements engineering society lacks a broad understanding of NFRs prioritization approaches and the challenges which need to be overcome. Therefore, we aim to investigate (i) the existing NFR prioritization techniques and their validation mechanisms, (ii) the role of Artificial Intelligence (AI) in NFRs prioritization, and (iii) the limitations of existing NFRs prioritization techniques. For this, we reviewed the literature published from 2008 till present and extracted 30 studies. The results reveal twenty-five NFRs prioritization techniques out of which only three are AI based. The major limitations we have come across are that most of the NFRs prioritization techniques are not scalable to large datasets, interdependencies between functional requirements (FRs) and NFRs are ignored, and the uncertainties associated with NFRs are not considered at all. However, the literature suggests that AI-based techniques and Fuzzy logic may be used to solve issues such as uncertainties i.e. ambiguities, vagueness, and subjective opinions of stakeholders. This review adds to the existing body of knowledge on NFRs and motivates the practitioners to focus on the NFR prioritization by highlighting the limitations of the existing methods.
+SN  - 1089-6503
+SN  - 978-1-7281-3421-5
+PY  - 2019
+SP  - 379
+EP  - 386
+DO  - 10.1109/SEAA.2019.00064
+AN  - WOS:000555692900055
+ER  -
+
+TY  - JOUR
+AU  - Rago, A
+AU  - Marcos, C
+AU  - Diaz-Pace, JA
+TI  - Identifying duplicate functionality in textual use cases by aligning semantic actions
+T2  - SOFTWARE AND SYSTEMS MODELING
+CP  - 14th International Conference on Business Process Modeling, Development, and Support (BPMDS) / 18th International Conference on Exploring Modeling Methods for Systems Analysis and Design (EMMSAD)
+AB  - Developing high-quality requirements specifications often demands a thoughtful analysis and an adequate level of expertise from analysts. Although requirements modeling techniques provide mechanisms for abstraction and clarity, fostering the reuse of shared functionality (e.g., via UML relationships for use cases), they are seldom employed in practice. A particular quality problem of textual requirements, such as use cases, is that of having duplicate pieces of functionality scattered across the specifications. Duplicate functionality can sometimes improve readability for end users, but hinders development-related tasks such as effort estimation, feature prioritization, and maintenance, among others. Unfortunately, inspecting textual requirements by hand in order to deal with redundant functionality can be an arduous, time-consuming, and error-prone activity for analysts. In this context, we introduce a novel approach called ReqAligner that aids analysts to spot signs of duplication in use cases in an automated fashion. To do so, ReqAligner combines several text processing techniques, such as a use case-aware classifier and a customized algorithm for sequence alignment. Essentially, the classifier converts the use cases into an abstract representation that consists of sequences of semantic actions, and then these sequences are compared pairwise in order to identify action matches, which become possible duplications. We have applied our technique to five real-world specifications, achieving promising results and identifying many sources of duplication in the use cases.
+SN  - 1619-1366
+SN  - 1619-1374
+DA  - MAY
+PY  - 2016
+VL  - 15
+IS  - 2
+SP  - 579
+EP  - 603
+DO  - 10.1007/s10270-014-0431-3
+AN  - WOS:000374567800015
+ER  -
+

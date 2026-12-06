@@ -1,0 +1,37 @@
+TY  - JOUR
+TI  - SHAP-Guided Feature Selection for Cross-Dataset Generalization in Network Intrusion Detection Systems
+T2  - IEEE Access
+SP  - 90926
+EP  - 90936
+AU  - C. Kılıç
+AU  - G. Şengül
+PY  - 2026
+KW  - Intrusion detection
+KW  - Modeling
+KW  - Fluid flow
+KW  - Random forests
+KW  - Ranking (statistics)
+KW  - Radio frequency
+KW  - Training
+KW  - Feature extraction
+KW  - Machine learning
+KW  - Trees (botanical)
+KW  - Cross-dataset generalization
+KW  - explainable artificial intelligence
+KW  - flow-based traffic analysis
+KW  - network intrusion detection
+KW  - random forest
+KW  - SHAP
+KW  - XGBoost
+DO  - 10.1109/ACCESS.2026.3703481
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 14
+VL  - 14
+JA  - IEEE Access
+Y1  - 2026
+AB  - Flow-based machine learning intrusion detection systems (IDS) often achieve near-perfect performance when trained and tested on a single benchmark dataset; nonetheless, their ability to generalize across datasets is a crucial and mostly unresolved challenge. This study analyzes the cross-dataset generalization behavior of an explainable, flow-based IDS trained on CICIDS2017 and externally evaluated on the CSE-CIC-IDS2018 dataset, which represents a more realistic network environment with varying attack implementations, traffic compositions, and background services. Two frequently used ensemble models, Random Forest and XGBoost, are trained solely on flow-level metadata without packet payload examination. After removing non-behavioral identifiers (Flow ID, Source IP, Destination IP, and Timestamp) and harmonizing feature schemas, the datasets are aligned into a unified 80-dimensional feature space extracted with CICFlowMeter. SHAP (TreeSHAP) is used to calculate global feature importance and create multiple explainability-driven feature subsets, such as model-specific Top-20 sets, a COMMON-10 intersection, and a UNION-30 superset. Although both models attain near-perfect accuracy and weighted F1-scores on CICIDS2017 (macro-F $1~\approx ~0.90$ ), when evaluated on CSE-CIC-IDS2018, macro-F1 drops to 0.127 for Random Forest and 0.119 for XGBoost, despite high overall accuracy, indicating a strong bias toward majority classes under domain shift conditions. SHAP-guided feature reduction provides a measurable but limited improvement for Random Forest, increasing macro-F1 from 0.127 to 0.166, while an additional port-removal ablation further improves macro-F1 to 0.207. In contrast, no significant cross-dataset improvement is observed for XGBoost. An additional practical observation is that SHAP-guided feature rankings remain highly stable across sample sizes: class-balanced subsets of approximately 400 flows (50 samples per class) produce highly similar Top-20 rankings to those obtained from 10,000 flows (1250 samples per class), supporting the feasibility of computationally efficient explainability. Overall, the results show that explainability-driven feature analysis improves transparency, compactness, and feature prioritization; however, it does not fully resolve the broader distributional shift challenges that limit cross-dataset generalization in flow-based intrusion detection systems.
+ER  - 
+
+

@@ -41,3 +41,13 @@ IEEE Xplore: 101 results
 Scopus: 157 results
 Web of Science: 82
 In total deduplicated: 216
+
+## ACT-0005 Title and abstract screening with exclusion criteria expanded
+
+Date: 2026-12-07
+Research phase: P3
+Researcher(s): Miloš Belčević
+
+Activity: Executed title and abstract screening of 100 records. 
+
+Note: Updated the protocol with additional exclusion criteria for “Offtopic, fake match, or other prioritization that is not requirements prioritization” (EC12). This is needed to exclude papers that are defacto unrelated but didn't get excluded through search due to similarities or certain keywords in the title. The newest protocol version has been uploaded to the repo with appropriate notes and protocol amendment.

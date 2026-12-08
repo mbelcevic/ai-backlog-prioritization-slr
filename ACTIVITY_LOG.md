@@ -51,3 +51,12 @@ Researcher(s): Miloš Belčević
 Activity: Executed title and abstract screening of 100 records. 
 
 Note: Updated the protocol with additional exclusion criteria for “Offtopic, fake match, or other prioritization that is not requirements prioritization” (EC12). This is needed to exclude papers that are defacto unrelated but didn't get excluded through search due to similarities or certain keywords in the title. The newest protocol version has been uploaded to the repo with appropriate notes and protocol amendment.
+
+
+## ACT-0006 Title and abstract screening
+
+Date: 2026-12-08
+Research phase: P3
+Researcher(s): Miloš Belčević
+
+Activity: Executed title and abstract scrteening of 70 records.

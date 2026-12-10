@@ -60,3 +60,13 @@ Research phase: P3
 Researcher(s): Miloš Belčević
 
 Activity: Executed title and abstract scrteening of 70 records.
+
+## ACT-0007 Title and abstract screening finished
+
+Date: 2026-12-10
+Research phase: P3
+Researcher(s): Miloš Belčević
+
+Activity: Executed title and abstract screening of the last 46 records.
+- Screening decisions are documented in the [Inclusion/exclusion sheet](Screening/Inclusion_exclusion%20sheet%20-%20Screened.xlsx).
+Overall: 108 included for full-text assessment, 22 uncertain, and 86 excluded

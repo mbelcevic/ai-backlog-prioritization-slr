@@ -70,3 +70,12 @@ Researcher(s): Miloš Belčević
 Activity: Executed title and abstract screening of the last 46 records.
 - Screening decisions are documented in the [Inclusion/exclusion sheet](Screening/Inclusion_exclusion%20sheet%20-%20Screened.xlsx).
 Overall: 108 included for full-text assessment, 22 uncertain, and 86 excluded
+
+## ACT-0008 Full-text screening of 'UNCERTAIN' records
+
+Date: 2026-12-16
+Research phase: P3
+Researcher(s): Miloš Belčević
+
+Activity: Conducted full-text screening of 22 records previously classified as 'UNCERTAIN' because the information available in their titles and abstracts was insufficient to determine eligibility. Of these, 11 records were included and 11 were excluded.
+Final number of included records: n = 119.

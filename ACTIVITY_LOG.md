@@ -79,3 +79,15 @@ Researcher(s): Miloš Belčević
 
 Activity: Conducted full-text screening of 22 records previously classified as 'UNCERTAIN' because the information available in their titles and abstracts was insufficient to determine eligibility. Of these, 11 records were included and 11 were excluded.
 Final number of included records: n = 119.
+
+## ACT-0009 Risk-of-bias assessment instruments and procedures, and protocol amendment
+
+Date: 2026-12-10 to 2026-12-17
+Research phase: P3 and P4
+Researcher(s): Miloš Belčević, Pavle Milošević, Dragan Pamučar
+
+Activity: Developed two purpose-specific risk-of-bias assessment instruments: Study-level Risk of Bias (SRoB) and Method-level Risk of Bias (MRoB), including assessment criteria, criticality classifications, judgement categories, aggregation rules, and minimum applicability thresholds. Additionally, defined five reporting bias indicators to inform synthesis-level reporting bias assessment.
+
+Amended the SLR protocol to expand P5 from “Study quality assessment” to “Study quality, risk of bias, and reporting bias assessment,” aligning the methodology with the relevant PRISMA 2020 requirements. Updated the research timetable to reflect actual progress and anticipated milestones.
+
+The methodological amendment was finalized following the completion of study selection and prior to the commencement of formal P5 assessments. No previous study selection decisions were affected.

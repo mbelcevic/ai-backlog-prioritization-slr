@@ -91,3 +91,11 @@ Activity: Developed two purpose-specific risk-of-bias assessment instruments: St
 Amended the SLR protocol to expand P5 from “Study quality assessment” to “Study quality, risk of bias, and reporting bias assessment,” aligning the methodology with the relevant PRISMA 2020 requirements. Updated the research timetable to reflect actual progress and anticipated milestones.
 
 The methodological amendment was finalized following the completion of study selection and prior to the commencement of formal P5 assessments. No previous study selection decisions were affected.
+
+## ACT-0010 Release immutability enabled
+
+Date: 2026-12-17
+Research phase: /
+Researcher(s): Miloš Belčević
+
+Activity: Enabled release immutability in the GitHub repository settings to prevent subsequent modification of published immutable release assets and associated Git tags, further strengthening research transparency, integrity, and traceability.

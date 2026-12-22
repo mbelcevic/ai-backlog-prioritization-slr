@@ -99,3 +99,11 @@ Research phase: /
 Researcher(s): Miloš Belčević
 
 Activity: Enabled release immutability in the GitHub repository settings to prevent subsequent modification of published immutable release assets and associated Git tags, further strengthening research transparency, integrity, and traceability.
+
+## ACT-0011 List for full-text screening and data extraction
+
+Date: 2026-12-22
+Research phase: P4 and P4
+Researcher(s): Miloš Belčević
+
+Activity: Prepared the final list of records included for full-text screening, with added data extraction fields to be filled for each record that is included in the study (not for excluded; exclusion criteria will be documented)

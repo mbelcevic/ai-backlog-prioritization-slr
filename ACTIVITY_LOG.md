@@ -107,3 +107,24 @@ Research phase: P4 and P4
 Researcher(s): Miloš Belčević
 
 Activity: Prepared the final list of records included for full-text screening, with added data extraction fields to be filled for each record that is included in the study (not for excluded; exclusion criteria will be documented)
+
+
+## ACT-0012 Full-text screening executed
+
+Date: 2026-12-22 - 2026-12-25
+Research phase: P4 
+Researcher(s): Miloš Belčević
+
+Activity: Completed the full-text screening stage for 119 records against the protocol’s inclusion and exclusion criteria. Of these, 90 records were included and 29 excluded. One exclusion concerned unavailable full text (EC9). Final overview of excluded records per exclusion code:
+
+EC2	6
+EC3	10
+EC4	1
+EC5	2
+EC6	1
+EC7	2
+EC9	1
+EC10	3
+EC12	3
+
+The 90 included records will proceed to study quality, risk-of-bias, and reporting-bias assessment, as well as full data extraction and validation, in accordance with the protocol (phases P5 and P6).
